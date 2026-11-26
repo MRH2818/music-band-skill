@@ -1,0 +1,179 @@
+{
+  "band_roster": [
+    {
+      "agent": "HarmonyKeysAgent",
+      "role": "Keyboardist (strings: strings)",
+      "track": "strings",
+      "instrument": "strings"
+    },
+    {
+      "agent": "BassistAgent",
+      "role": "Bassist (bass: sub_bass)",
+      "track": "bass",
+      "instrument": "sub_bass"
+    },
+    {
+      "agent": "VocalistAgent",
+      "role": "Vocal/Melody Lead (piano: piano)",
+      "track": "piano",
+      "instrument": "piano"
+    },
+    {
+      "agent": "LeadSoloistAgent",
+      "role": "Lead Soloist (choir: vocal_choir)",
+      "track": "choir",
+      "instrument": "vocal_choir"
+    },
+    {
+      "agent": "ArpTextureAgent",
+      "role": "Arp/Texture (harp: pluck_guitar)",
+      "track": "harp",
+      "instrument": "pluck_guitar"
+    }
+  ],
+  "conductor": "ConductorAgent (Full-Mix & Multi-Stem Audition)",
+  "num_takes": 2,
+  "initial_synergy_score": 85.5,
+  "final_synergy_score": 94.2,
+  "synergy_improvement": 8.7,
+  "takes": [
+    {
+      "take_number": 1,
+      "overall_synergy_score": 85.5,
+      "kick_bass_pocket_score": 92.0,
+      "vocal_lead_separation_score": 57.2,
+      "harmonic_consonance_score": 97.2,
+      "spectral_balance_score": 89.8,
+      "dynamic_contrast_score": 88.9,
+      "listening_logs": [
+        {
+          "listener_agent": "HarmonyKeysAgent",
+          "target_agent": "Ensemble Score",
+          "observation": "Established 12-chord voice-led harmonic progression in C lydian.",
+          "adaptation": "Broadcast smooth 4-voice chord voicings to Bassist, Vocalist, and Soloist agents."
+        },
+        {
+          "listener_agent": "BassistAgent",
+          "target_agent": "HarmonyKeysAgent",
+          "observation": "No kick drum present; tracked 12 harmonic root/bass movements.",
+          "adaptation": "Anchored low-end harmonic foundation with smooth root and fifth motion."
+        },
+        {
+          "listener_agent": "VocalistAgent",
+          "target_agent": "HarmonyKeysAgent & DrummerAgent",
+          "observation": "Listened to active chord tones and backbeat pulse across 32 melodic phrases.",
+          "adaptation": "Phrased lead melody with vowel formants and harmonic target resolution."
+        },
+        {
+          "listener_agent": "LeadSoloistAgent",
+          "target_agent": "VocalistAgent & HarmonyKeysAgent",
+          "observation": "Monitored Vocalist occupancy across 191 16th-note steps.",
+          "adaptation": "Played call-and-response counter-melody in vocal breathing gaps and ducked register/velocity during active vocal phrases."
+        },
+        {
+          "listener_agent": "ArpTextureAgent",
+          "target_agent": "HarmonyKeysAgent & DrummerAgent",
+          "observation": "Followed 12 voice-led chord voicings on subdivisions.",
+          "adaptation": "Wove rhythmic arpeggio patterns locked to the harmonic changes (gate_scale=1.00)."
+        }
+      ],
+      "conductor_summary": "Take 1 Audition Complete (Synergy 85.5/100): Solid initial groove and harmonic foundation, but I want tighter Kick-Bass pocket lock (92.0%), cleaner Vocal/Lead call-and-response separation (57.2%), and better register carving from Keys (89.8%). Applying feedback for Take 2.",
+      "conductor_feedback": [
+        {
+          "target_agent": "LeadSoloistAgent",
+          "role": "Lead Soloist / Counter-Melody",
+          "issue_detected": "Melodic collision detected with VocalistAgent (separation score 57.2%).",
+          "directive_summary": "Play call-and-response: duck velocity and shift to complementary 3rd/6th intervals while the Vocalist sings, then step forward with turnaround fills during vocal rests.",
+          "adjustments": {
+            "strict_call_and_response": true
+          }
+        },
+        {
+          "target_agent": "VocalistAgent",
+          "role": "Vocalist / Melody",
+          "issue_detected": "Detected minor-2nd harmonic rubs against active chord tones and tight phrase turnarounds (consonance 97.2%).",
+          "directive_summary": "Resolve any semitone passing rubs cleanly onto active chord tones from HarmonyKeysAgent and leave breathing space at 4-bar turnarounds.",
+          "adjustments": {
+            "resolve_chord_clashes": true,
+            "phrase_breathing_space": true,
+            "velocity_offset": 3
+          }
+        },
+        {
+          "target_agent": "HarmonyKeysAgent",
+          "role": "Keyboardist / Harmony",
+          "issue_detected": "Chord voicings occasionally cross above the lead melody or dip into the Bassist's register (balance 89.8%).",
+          "directive_summary": "Tuck top chord inversions underneath the Vocalist's active pitch and tighten low-mid spacing so the Bassist and Vocalist sit clearly in the mix.",
+          "adjustments": {
+            "duck_under_vocals": true,
+            "velocity_offset": -3
+          }
+        },
+        {
+          "target_agent": "ArpTextureAgent",
+          "role": "Arpeggiator / Texture",
+          "issue_detected": "Arpeggio note tails slightly mask the vocal/lead transients in dense sections.",
+          "directive_summary": "Shorten arpeggio gate slightly (0.88x) and tuck velocity by -4 so the texture sparkles without crowding the lead.",
+          "adjustments": {
+            "gate_scale": 0.88,
+            "velocity_offset": -4
+          }
+        }
+      ]
+    },
+    {
+      "take_number": 2,
+      "overall_synergy_score": 94.2,
+      "kick_bass_pocket_score": 92.0,
+      "vocal_lead_separation_score": 99.0,
+      "harmonic_consonance_score": 99.5,
+      "spectral_balance_score": 91.3,
+      "dynamic_contrast_score": 85.5,
+      "listening_logs": [
+        {
+          "listener_agent": "HarmonyKeysAgent",
+          "target_agent": "BassistAgent & VocalistAgent",
+          "observation": "Heard low-mid overlap below 180 Hz and vocal presence in upper register (shift=+0 st).",
+          "adaptation": "Inverted conflicting top chord tones below the lead vocal and carved low-mid space for the bass."
+        },
+        {
+          "listener_agent": "BassistAgent",
+          "target_agent": "HarmonyKeysAgent",
+          "observation": "No kick drum present; tracked 12 harmonic root/bass movements.",
+          "adaptation": "Anchored low-end harmonic foundation with smooth root and fifth motion."
+        },
+        {
+          "listener_agent": "VocalistAgent",
+          "target_agent": "HarmonyKeysAgent & DrummerAgent",
+          "observation": "Listened to active chord tones and backbeat pulse across 32 melodic phrases.",
+          "adaptation": "Phrased lead melody with vowel formants and harmonic target resolution (resolved dissonant passing tones per Conductor feedback)."
+        },
+        {
+          "listener_agent": "LeadSoloistAgent",
+          "target_agent": "VocalistAgent & HarmonyKeysAgent",
+          "observation": "Monitored Vocalist occupancy across 187 16th-note steps.",
+          "adaptation": "Played call-and-response counter-melody in vocal breathing gaps and ducked register/velocity during active vocal phrases."
+        },
+        {
+          "listener_agent": "ArpTextureAgent",
+          "target_agent": "HarmonyKeysAgent & DrummerAgent",
+          "observation": "Followed 12 voice-led chord voicings on subdivisions.",
+          "adaptation": "Wove rhythmic arpeggio patterns locked to the harmonic changes (gate_scale=0.88)."
+        }
+      ],
+      "conductor_summary": "Take 2 Master Approval (Synergy 94.2/100): The band locked in \u2014 Bassist is tight on the Drummer's kick transients (92.0%), Lead Soloist breathes in call-and-response around the Vocalist (99.0%), and Keys carved a clean pocket in the mids (91.3%). Approved for final master.",
+      "conductor_feedback": [
+        {
+          "target_agent": "HarmonyKeysAgent",
+          "role": "Keyboardist / Harmony",
+          "issue_detected": "Chord voicings occasionally cross above the lead melody or dip into the Bassist's register (balance 91.3%).",
+          "directive_summary": "Tuck top chord inversions underneath the Vocalist's active pitch and tighten low-mid spacing so the Bassist and Vocalist sit clearly in the mix.",
+          "adjustments": {
+            "duck_under_vocals": true,
+            "velocity_offset": -3
+          }
+        }
+      ]
+    }
+  ]
+}

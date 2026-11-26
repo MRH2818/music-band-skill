@@ -1,0 +1,374 @@
+{
+  "title": "Starlight Overture",
+  "genre": "Cinematic Orchestral / Piano & Strings",
+  "key": "C",
+  "scale": "lydian",
+  "bpm": 92,
+  "swing": 0.0,
+  "humanize_timing": 0.006,
+  "humanize_velocity": 5,
+  "seed": 2001,
+  "tracks": {
+    "piano": {
+      "instrument": "piano",
+      "gain": 0.85,
+      "pan": -0.08,
+      "reverb": 0.34
+    },
+    "strings": {
+      "instrument": "strings",
+      "gain": 0.78,
+      "pan": 0.0,
+      "chorus": 0.3,
+      "reverb": 0.42
+    },
+    "harp": {
+      "instrument": "pluck_guitar",
+      "gain": 0.62,
+      "pan": 0.25,
+      "delay": 0.22,
+      "reverb": 0.38
+    },
+    "choir": {
+      "instrument": "vocal_choir",
+      "gain": 0.64,
+      "pan": -0.18,
+      "chorus": 0.28,
+      "reverb": 0.44
+    },
+    "bass": {
+      "instrument": "sub_bass",
+      "gain": 0.76,
+      "pan": 0.0,
+      "reverb": 0.15
+    }
+  },
+  "sections": [
+    {
+      "name": "Movement I - Awakening",
+      "chords": [
+        "Cmaj9",
+        "Dadd9",
+        "Em7",
+        "Bm7"
+      ],
+      "beats_per_chord": 4.0,
+      "voicing_low": 48,
+      "voicing_high": 76,
+      "layers": {
+        "chords_track": {
+          "track": "strings",
+          "rhythm": "sustained",
+          "velocity": 78
+        },
+        "arp": {
+          "track": "harp",
+          "pattern": "up",
+          "step_beats": 0.5,
+          "octave_span": 2,
+          "velocity": 80
+        },
+        "bass": {
+          "track": "bass",
+          "style": "sub_drone",
+          "octave": 2
+        },
+        "melody": {
+          "track": "piano",
+          "octave": 5,
+          "degrees": [
+            [
+              1,
+              0.0,
+              1.5,
+              96
+            ],
+            [
+              2,
+              1.5,
+              0.5,
+              90
+            ],
+            [
+              3,
+              2.0,
+              2.0,
+              100
+            ],
+            [
+              4,
+              4.0,
+              1.5,
+              104
+            ],
+            [
+              5,
+              5.5,
+              0.5,
+              98
+            ],
+            [
+              2,
+              6.0,
+              2.0,
+              94
+            ],
+            [
+              3,
+              8.0,
+              1.5,
+              100
+            ],
+            [
+              5,
+              9.5,
+              0.5,
+              102
+            ],
+            [
+              7,
+              10.0,
+              2.0,
+              108
+            ],
+            [
+              6,
+              12.0,
+              2.0,
+              102
+            ],
+            [
+              5,
+              14.0,
+              2.0,
+              96
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "name": "Movement II - Ascent to Orbit",
+      "chords": [
+        "Am9",
+        "Gadd9",
+        "Dadd9",
+        "Cmaj9",
+        "Am9",
+        "Bm7",
+        "Dadd9",
+        "Cmaj9"
+      ],
+      "beats_per_chord": 4.0,
+      "voicing_low": 48,
+      "voicing_high": 79,
+      "layers": {
+        "chords_track": {
+          "track": "strings",
+          "rhythm": "sustained",
+          "velocity": 94
+        },
+        "arp": {
+          "track": "harp",
+          "pattern": "up_down",
+          "step_beats": 0.25,
+          "octave_span": 2,
+          "velocity": 84
+        },
+        "bass": {
+          "track": "bass",
+          "style": "sub_drone",
+          "octave": 2
+        },
+        "melody": {
+          "track": "piano",
+          "octave": 5,
+          "degrees": [
+            [
+              6,
+              0.0,
+              1.5,
+              106
+            ],
+            [
+              7,
+              1.5,
+              0.5,
+              104
+            ],
+            [
+              8,
+              2.0,
+              2.0,
+              112
+            ],
+            [
+              7,
+              4.0,
+              1.5,
+              108
+            ],
+            [
+              5,
+              5.5,
+              0.5,
+              100
+            ],
+            [
+              3,
+              6.0,
+              2.0,
+              102
+            ],
+            [
+              4,
+              8.0,
+              1.5,
+              108
+            ],
+            [
+              5,
+              9.5,
+              0.5,
+              106
+            ],
+            [
+              6,
+              10.0,
+              2.0,
+              110
+            ],
+            [
+              5,
+              12.0,
+              3.0,
+              112
+            ],
+            [
+              3,
+              15.0,
+              1.0,
+              96
+            ],
+            [
+              6,
+              16.0,
+              1.5,
+              108
+            ],
+            [
+              8,
+              17.5,
+              0.5,
+              112
+            ],
+            [
+              10,
+              18.0,
+              2.0,
+              118
+            ],
+            [
+              9,
+              20.0,
+              1.5,
+              114
+            ],
+            [
+              7,
+              21.5,
+              0.5,
+              108
+            ],
+            [
+              5,
+              22.0,
+              2.0,
+              106
+            ],
+            [
+              6,
+              24.0,
+              1.5,
+              110
+            ],
+            [
+              7,
+              25.5,
+              0.5,
+              112
+            ],
+            [
+              9,
+              26.0,
+              2.0,
+              116
+            ],
+            [
+              8,
+              28.0,
+              3.8,
+              118
+            ]
+          ]
+        },
+        "counter_melody": {
+          "track": "choir",
+          "octave": 5,
+          "degrees": [
+            [
+              1,
+              0.0,
+              2.0,
+              86
+            ],
+            [
+              5,
+              4.0,
+              2.0,
+              88
+            ],
+            [
+              4,
+              8.0,
+              2.0,
+              90
+            ],
+            [
+              3,
+              12.0,
+              2.0,
+              88
+            ],
+            [
+              6,
+              16.0,
+              2.0,
+              92
+            ],
+            [
+              5,
+              20.0,
+              2.0,
+              90
+            ],
+            [
+              4,
+              24.0,
+              2.0,
+              94
+            ],
+            [
+              1,
+              28.0,
+              3.8,
+              96
+            ]
+          ]
+        }
+      }
+    }
+  ],
+  "slug": "03_starlight_overture_cinematic",
+  "description": "Emotional film score in C Lydian / Major combining grand piano motifs, lush string ensemble harmonies, harp arpeggios, chimes, and deep cinematic bass."
+}

@@ -1,0 +1,73 @@
+{
+  "title": "Starlight Overture",
+  "key": "C lydian",
+  "bpm": 92.0,
+  "duration_sec": 33.46,
+  "total_notes": 260,
+  "pitched_notes": 260,
+  "drum_hits": 0,
+  "tracks": [
+    "bass",
+    "choir",
+    "harp",
+    "piano",
+    "strings"
+  ],
+  "peak_dbfs": -0.8,
+  "rms_dbfs": -11.74,
+  "crest_factor_db": 10.94,
+  "stereo_correlation": 0.306,
+  "scale_adherence_ratio": 1.0,
+  "is_clipping": false,
+  "has_nan_or_inf": false,
+  "status": "PASS",
+  "rehearsal_summary": {
+    "num_takes": 2,
+    "initial_synergy_score": 85.5,
+    "final_synergy_score": 94.2,
+    "synergy_improvement": 8.7,
+    "band_roster": [
+      {
+        "agent": "HarmonyKeysAgent",
+        "role": "Keyboardist (strings: strings)",
+        "track": "strings",
+        "instrument": "strings"
+      },
+      {
+        "agent": "BassistAgent",
+        "role": "Bassist (bass: sub_bass)",
+        "track": "bass",
+        "instrument": "sub_bass"
+      },
+      {
+        "agent": "VocalistAgent",
+        "role": "Vocal/Melody Lead (piano: piano)",
+        "track": "piano",
+        "instrument": "piano"
+      },
+      {
+        "agent": "LeadSoloistAgent",
+        "role": "Lead Soloist (choir: vocal_choir)",
+        "track": "choir",
+        "instrument": "vocal_choir"
+      },
+      {
+        "agent": "ArpTextureAgent",
+        "role": "Arp/Texture (harp: pluck_guitar)",
+        "track": "harp",
+        "instrument": "pluck_guitar"
+      }
+    ]
+  },
+  "files": {
+    "wav": "C:\\Users\\codr9\\dev\\music-skill\\examples\\03_starlight_overture_cinematic\\03_starlight_overture_cinematic.wav",
+    "mp3": "C:\\Users\\codr9\\dev\\music-skill\\examples\\03_starlight_overture_cinematic\\03_starlight_overture_cinematic.mp3",
+    "midi": "C:\\Users\\codr9\\dev\\music-skill\\examples\\03_starlight_overture_cinematic\\03_starlight_overture_cinematic.mid",
+    "abc": "C:\\Users\\codr9\\dev\\music-skill\\examples\\03_starlight_overture_cinematic\\03_starlight_overture_cinematic.abc",
+    "musicxml": "C:\\Users\\codr9\\dev\\music-skill\\examples\\03_starlight_overture_cinematic\\03_starlight_overture_cinematic.musicxml",
+    "score_json": "C:\\Users\\codr9\\dev\\music-skill\\examples\\03_starlight_overture_cinematic\\03_starlight_overture_cinematic_score.json",
+    "rehearsal_json": "C:\\Users\\codr9\\dev\\music-skill\\examples\\03_starlight_overture_cinematic\\03_starlight_overture_cinematic_rehearsal.json",
+    "analysis_png": "C:\\Users\\codr9\\dev\\music-skill\\examples\\03_starlight_overture_cinematic\\03_starlight_overture_cinematic_analysis.png",
+    "qa_json": "C:\\Users\\codr9\\dev\\music-skill\\examples\\03_starlight_overture_cinematic\\03_starlight_overture_cinematic_qa_report.json"
+  }
+}

@@ -1,0 +1,172 @@
+[
+  {
+    "title": "Neon Horizon",
+    "key": "D natural_minor",
+    "bpm": 116.0,
+    "duration_sec": 43.56,
+    "total_notes": 1171,
+    "pitched_notes": 732,
+    "drum_hits": 439,
+    "tracks": [
+      "arp",
+      "bass",
+      "bell",
+      "drums",
+      "lead",
+      "pad"
+    ],
+    "peak_dbfs": -0.8,
+    "rms_dbfs": -14.05,
+    "crest_factor_db": 13.25,
+    "stereo_correlation": 0.622,
+    "scale_adherence_ratio": 0.986,
+    "is_clipping": false,
+    "has_nan_or_inf": false,
+    "status": "PASS",
+    "files": {
+      "wav": "examples\\01_neon_horizon_synthwave\\01_neon_horizon_synthwave.wav",
+      "mp3": "examples\\01_neon_horizon_synthwave\\01_neon_horizon_synthwave.mp3",
+      "midi": "examples\\01_neon_horizon_synthwave\\01_neon_horizon_synthwave.mid",
+      "abc": "examples\\01_neon_horizon_synthwave\\01_neon_horizon_synthwave.abc",
+      "musicxml": "examples\\01_neon_horizon_synthwave\\01_neon_horizon_synthwave.musicxml",
+      "score_json": "examples\\01_neon_horizon_synthwave\\01_neon_horizon_synthwave_score.json",
+      "analysis_png": "examples\\01_neon_horizon_synthwave\\01_neon_horizon_synthwave_analysis.png",
+      "qa_json": "examples\\01_neon_horizon_synthwave\\01_neon_horizon_synthwave_qa_report.json"
+    }
+  },
+  {
+    "title": "Rain on 4th Street",
+    "key": "F major",
+    "bpm": 84.0,
+    "duration_sec": 36.49,
+    "total_notes": 397,
+    "pitched_notes": 219,
+    "drum_hits": 178,
+    "tracks": [
+      "bass",
+      "drums",
+      "guitar",
+      "rhodes",
+      "vibes"
+    ],
+    "peak_dbfs": -0.8,
+    "rms_dbfs": -12.73,
+    "crest_factor_db": 11.93,
+    "stereo_correlation": 0.773,
+    "scale_adherence_ratio": 0.895,
+    "is_clipping": false,
+    "has_nan_or_inf": false,
+    "status": "PASS",
+    "files": {
+      "wav": "examples\\02_rain_on_4th_lofi_jazz\\02_rain_on_4th_lofi_jazz.wav",
+      "mp3": "examples\\02_rain_on_4th_lofi_jazz\\02_rain_on_4th_lofi_jazz.mp3",
+      "midi": "examples\\02_rain_on_4th_lofi_jazz\\02_rain_on_4th_lofi_jazz.mid",
+      "abc": "examples\\02_rain_on_4th_lofi_jazz\\02_rain_on_4th_lofi_jazz.abc",
+      "musicxml": "examples\\02_rain_on_4th_lofi_jazz\\02_rain_on_4th_lofi_jazz.musicxml",
+      "score_json": "examples\\02_rain_on_4th_lofi_jazz\\02_rain_on_4th_lofi_jazz_score.json",
+      "analysis_png": "examples\\02_rain_on_4th_lofi_jazz\\02_rain_on_4th_lofi_jazz_analysis.png",
+      "qa_json": "examples\\02_rain_on_4th_lofi_jazz\\02_rain_on_4th_lofi_jazz_qa_report.json"
+    }
+  },
+  {
+    "title": "Starlight Overture",
+    "key": "C lydian",
+    "bpm": 92.0,
+    "duration_sec": 33.47,
+    "total_notes": 260,
+    "pitched_notes": 260,
+    "drum_hits": 0,
+    "tracks": [
+      "bass",
+      "bell",
+      "harp",
+      "piano",
+      "strings"
+    ],
+    "peak_dbfs": -0.8,
+    "rms_dbfs": -12.56,
+    "crest_factor_db": 11.76,
+    "stereo_correlation": 0.301,
+    "scale_adherence_ratio": 1.0,
+    "is_clipping": false,
+    "has_nan_or_inf": false,
+    "status": "PASS",
+    "files": {
+      "wav": "examples\\03_starlight_overture_cinematic\\03_starlight_overture_cinematic.wav",
+      "mp3": "examples\\03_starlight_overture_cinematic\\03_starlight_overture_cinematic.mp3",
+      "midi": "examples\\03_starlight_overture_cinematic\\03_starlight_overture_cinematic.mid",
+      "abc": "examples\\03_starlight_overture_cinematic\\03_starlight_overture_cinematic.abc",
+      "musicxml": "examples\\03_starlight_overture_cinematic\\03_starlight_overture_cinematic.musicxml",
+      "score_json": "examples\\03_starlight_overture_cinematic\\03_starlight_overture_cinematic_score.json",
+      "analysis_png": "examples\\03_starlight_overture_cinematic\\03_starlight_overture_cinematic_analysis.png",
+      "qa_json": "examples\\03_starlight_overture_cinematic\\03_starlight_overture_cinematic_qa_report.json"
+    }
+  },
+  {
+    "title": "Emerald Citadel",
+    "key": "E natural_minor",
+    "bpm": 132.0,
+    "duration_sec": 16.73,
+    "total_notes": 481,
+    "pitched_notes": 299,
+    "drum_hits": 182,
+    "tracks": [
+      "arp",
+      "bass",
+      "counter",
+      "drums",
+      "lead"
+    ],
+    "peak_dbfs": -0.8,
+    "rms_dbfs": -15.05,
+    "crest_factor_db": 14.25,
+    "stereo_correlation": 0.907,
+    "scale_adherence_ratio": 0.987,
+    "is_clipping": false,
+    "has_nan_or_inf": false,
+    "status": "PASS",
+    "files": {
+      "wav": "examples\\04_emerald_citadel_chiptune_vgm\\04_emerald_citadel_chiptune_vgm.wav",
+      "mp3": "examples\\04_emerald_citadel_chiptune_vgm\\04_emerald_citadel_chiptune_vgm.mp3",
+      "midi": "examples\\04_emerald_citadel_chiptune_vgm\\04_emerald_citadel_chiptune_vgm.mid",
+      "abc": "examples\\04_emerald_citadel_chiptune_vgm\\04_emerald_citadel_chiptune_vgm.abc",
+      "musicxml": "examples\\04_emerald_citadel_chiptune_vgm\\04_emerald_citadel_chiptune_vgm.musicxml",
+      "score_json": "examples\\04_emerald_citadel_chiptune_vgm\\04_emerald_citadel_chiptune_vgm_score.json",
+      "analysis_png": "examples\\04_emerald_citadel_chiptune_vgm\\04_emerald_citadel_chiptune_vgm_analysis.png",
+      "qa_json": "examples\\04_emerald_citadel_chiptune_vgm\\04_emerald_citadel_chiptune_vgm_qa_report.json"
+    }
+  },
+  {
+    "title": "Chaconne in G Minor",
+    "key": "G harmonic_minor",
+    "bpm": 96.0,
+    "duration_sec": 22.16,
+    "total_notes": 252,
+    "pitched_notes": 252,
+    "drum_hits": 0,
+    "tracks": [
+      "continuo",
+      "harpsichord",
+      "soprano",
+      "strings"
+    ],
+    "peak_dbfs": -0.8,
+    "rms_dbfs": -13.31,
+    "crest_factor_db": 12.51,
+    "stereo_correlation": 0.356,
+    "scale_adherence_ratio": 0.94,
+    "is_clipping": false,
+    "has_nan_or_inf": false,
+    "status": "PASS",
+    "files": {
+      "wav": "examples\\05_baroque_chaconne_g_minor\\05_baroque_chaconne_g_minor.wav",
+      "mp3": "examples\\05_baroque_chaconne_g_minor\\05_baroque_chaconne_g_minor.mp3",
+      "midi": "examples\\05_baroque_chaconne_g_minor\\05_baroque_chaconne_g_minor.mid",
+      "abc": "examples\\05_baroque_chaconne_g_minor\\05_baroque_chaconne_g_minor.abc",
+      "musicxml": "examples\\05_baroque_chaconne_g_minor\\05_baroque_chaconne_g_minor.musicxml",
+      "score_json": "examples\\05_baroque_chaconne_g_minor\\05_baroque_chaconne_g_minor_score.json",
+      "analysis_png": "examples\\05_baroque_chaconne_g_minor\\05_baroque_chaconne_g_minor_analysis.png",
+      "qa_json": "examples\\05_baroque_chaconne_g_minor\\05_baroque_chaconne_g_minor_qa_report.json"
+    }
+  }
+]

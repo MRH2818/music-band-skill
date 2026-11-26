@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Temporary / Pages staging
+_site/
+output/
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

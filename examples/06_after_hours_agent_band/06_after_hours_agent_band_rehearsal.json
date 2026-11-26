@@ -1,0 +1,158 @@
+{
+  "band_roster": [
+    {
+      "agent": "HarmonyKeysAgent",
+      "role": "Keyboardist (rhodes: epiano)",
+      "track": "rhodes",
+      "instrument": "epiano"
+    },
+    {
+      "agent": "DrummerAgent",
+      "role": "Drummer (drums)",
+      "track": "drums",
+      "instrument": "drums"
+    },
+    {
+      "agent": "BassistAgent",
+      "role": "Bassist (bass: upright_bass)",
+      "track": "bass",
+      "instrument": "upright_bass"
+    },
+    {
+      "agent": "VocalistAgent",
+      "role": "Lead Vocalist (vocals: vocal_lead)",
+      "track": "vocals",
+      "instrument": "vocal_lead"
+    },
+    {
+      "agent": "LeadSoloistAgent",
+      "role": "Lead Soloist (guitar: pluck_guitar)",
+      "track": "guitar",
+      "instrument": "pluck_guitar"
+    }
+  ],
+  "conductor": "ConductorAgent (Full-Mix & Multi-Stem Audition)",
+  "num_takes": 2,
+  "initial_synergy_score": 94.2,
+  "final_synergy_score": 98.2,
+  "synergy_improvement": 4.0,
+  "takes": [
+    {
+      "take_number": 1,
+      "overall_synergy_score": 94.2,
+      "kick_bass_pocket_score": 93.2,
+      "vocal_lead_separation_score": 99.0,
+      "harmonic_consonance_score": 98.3,
+      "spectral_balance_score": 94.4,
+      "dynamic_contrast_score": 82.7,
+      "listening_logs": [
+        {
+          "listener_agent": "HarmonyKeysAgent",
+          "target_agent": "Ensemble Score",
+          "observation": "Established 12-chord voice-led harmonic progression in A natural_minor.",
+          "adaptation": "Broadcast smooth 4-voice chord voicings to Bassist, Vocalist, and Soloist agents."
+        },
+        {
+          "listener_agent": "DrummerAgent",
+          "target_agent": "HarmonyKeysAgent & Section Form",
+          "observation": "Tracked 2 structural sections and chord downbeats at 112 BPM.",
+          "adaptation": "Placed kick transients on harmonic anchors and shaped hi-hat/snare dynamics across sections."
+        },
+        {
+          "listener_agent": "BassistAgent",
+          "target_agent": "DrummerAgent & HarmonyKeysAgent",
+          "observation": "Detected 80 acoustic kick transients in Drummer stem + 12 chord roots.",
+          "adaptation": "Locked bassline attacks and root accents to kick transients (pocket_lock=0.55)."
+        },
+        {
+          "listener_agent": "VocalistAgent",
+          "target_agent": "HarmonyKeysAgent & DrummerAgent",
+          "observation": "Listened to active chord tones and backbeat pulse across 16 melodic phrases.",
+          "adaptation": "Phrased lead melody with vowel formants and harmonic target resolution."
+        },
+        {
+          "listener_agent": "LeadSoloistAgent",
+          "target_agent": "VocalistAgent & HarmonyKeysAgent",
+          "observation": "Monitored Vocalist occupancy across 80 16th-note steps.",
+          "adaptation": "Played call-and-response counter-melody in vocal breathing gaps and ducked register/velocity during active vocal phrases."
+        }
+      ],
+      "conductor_summary": "Take 1 Audition Complete (Synergy 94.2/100): Solid initial groove and harmonic foundation, but I want tighter Kick-Bass pocket lock (93.2%), cleaner Vocal/Lead call-and-response separation (99.0%), and better register carving from Keys (94.4%). Applying feedback for Take 2.",
+      "conductor_feedback": [
+        {
+          "target_agent": "VocalistAgent",
+          "role": "Vocalist / Melody",
+          "issue_detected": "Detected minor-2nd harmonic rubs against active chord tones and tight phrase turnarounds (consonance 98.3%).",
+          "directive_summary": "Resolve any semitone passing rubs cleanly onto active chord tones from HarmonyKeysAgent and leave breathing space at 4-bar turnarounds.",
+          "adjustments": {
+            "resolve_chord_clashes": true,
+            "phrase_breathing_space": true,
+            "velocity_offset": 3
+          }
+        },
+        {
+          "target_agent": "HarmonyKeysAgent",
+          "role": "Keyboardist / Harmony",
+          "issue_detected": "Chord voicings occasionally cross above the lead melody or dip into the Bassist's register (balance 94.4%).",
+          "directive_summary": "Tuck top chord inversions underneath the Vocalist's active pitch and tighten low-mid spacing so the Bassist and Vocalist sit clearly in the mix.",
+          "adjustments": {
+            "duck_under_vocals": true,
+            "velocity_offset": -3
+          }
+        },
+        {
+          "target_agent": "DrummerAgent",
+          "role": "Drummer",
+          "issue_detected": "Dynamic lift between Intro/Verse and Chorus is modest (82.7%).",
+          "directive_summary": "Pull back hi-hat/cymbal intensity in the Intro and punch harder (+8 velocity) entering the Chorus/Climax.",
+          "adjustments": {
+            "boost_section_contrast": true
+          }
+        }
+      ]
+    },
+    {
+      "take_number": 2,
+      "overall_synergy_score": 98.2,
+      "kick_bass_pocket_score": 99.0,
+      "vocal_lead_separation_score": 99.0,
+      "harmonic_consonance_score": 99.3,
+      "spectral_balance_score": 94.4,
+      "dynamic_contrast_score": 98.0,
+      "listening_logs": [
+        {
+          "listener_agent": "HarmonyKeysAgent",
+          "target_agent": "BassistAgent & VocalistAgent",
+          "observation": "Heard low-mid overlap below 180 Hz and vocal presence in upper register (shift=+0 st).",
+          "adaptation": "Inverted conflicting top chord tones below the lead vocal and carved low-mid space for the bass."
+        },
+        {
+          "listener_agent": "DrummerAgent",
+          "target_agent": "HarmonyKeysAgent & Section Form",
+          "observation": "Tracked 2 structural sections and chord downbeats at 112 BPM.",
+          "adaptation": "Placed kick transients on harmonic anchors and shaped hi-hat/snare dynamics across sections. Expanded Intro->Chorus dynamic lift per Conductor feedback."
+        },
+        {
+          "listener_agent": "BassistAgent",
+          "target_agent": "DrummerAgent & HarmonyKeysAgent",
+          "observation": "Detected 80 acoustic kick transients in Drummer stem + 12 chord roots.",
+          "adaptation": "Locked bassline attacks and root accents to kick transients (pocket_lock=0.95)."
+        },
+        {
+          "listener_agent": "VocalistAgent",
+          "target_agent": "HarmonyKeysAgent & DrummerAgent",
+          "observation": "Listened to active chord tones and backbeat pulse across 16 melodic phrases.",
+          "adaptation": "Phrased lead melody with vowel formants and harmonic target resolution (resolved dissonant passing tones per Conductor feedback)."
+        },
+        {
+          "listener_agent": "LeadSoloistAgent",
+          "target_agent": "VocalistAgent & HarmonyKeysAgent",
+          "observation": "Monitored Vocalist occupancy across 80 16th-note steps.",
+          "adaptation": "Played call-and-response counter-melody in vocal breathing gaps and ducked register/velocity during active vocal phrases."
+        }
+      ],
+      "conductor_summary": "Take 2 Master Approval (Synergy 98.2/100): The band locked in \u2014 Bassist is tight on the Drummer's kick transients (99.0%), Lead Soloist breathes in call-and-response around the Vocalist (99.0%), and Keys carved a clean pocket in the mids (94.4%). Approved for final master.",
+      "conductor_feedback": []
+    }
+  ]
+}

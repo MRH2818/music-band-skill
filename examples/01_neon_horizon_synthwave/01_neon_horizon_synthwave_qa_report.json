@@ -1,0 +1,80 @@
+{
+  "title": "Neon Horizon",
+  "key": "D natural_minor",
+  "bpm": 116.0,
+  "duration_sec": 43.56,
+  "total_notes": 1176,
+  "pitched_notes": 737,
+  "drum_hits": 439,
+  "tracks": [
+    "arp",
+    "bass",
+    "bell",
+    "drums",
+    "lead",
+    "pad"
+  ],
+  "peak_dbfs": -0.8,
+  "rms_dbfs": -14.34,
+  "crest_factor_db": 13.54,
+  "stereo_correlation": 0.621,
+  "scale_adherence_ratio": 0.986,
+  "is_clipping": false,
+  "has_nan_or_inf": false,
+  "status": "PASS",
+  "rehearsal_summary": {
+    "num_takes": 2,
+    "initial_synergy_score": 89.1,
+    "final_synergy_score": 98.1,
+    "synergy_improvement": 9.0,
+    "band_roster": [
+      {
+        "agent": "HarmonyKeysAgent",
+        "role": "Keyboardist (pad: analog_pad)",
+        "track": "pad",
+        "instrument": "analog_pad"
+      },
+      {
+        "agent": "DrummerAgent",
+        "role": "Drummer (drums)",
+        "track": "drums",
+        "instrument": "drums"
+      },
+      {
+        "agent": "BassistAgent",
+        "role": "Bassist (bass: synth_bass)",
+        "track": "bass",
+        "instrument": "synth_bass"
+      },
+      {
+        "agent": "VocalistAgent",
+        "role": "Vocal/Melody Lead (lead: lead_synth)",
+        "track": "lead",
+        "instrument": "lead_synth"
+      },
+      {
+        "agent": "LeadSoloistAgent",
+        "role": "Lead Soloist (bell: bell)",
+        "track": "bell",
+        "instrument": "bell"
+      },
+      {
+        "agent": "ArpTextureAgent",
+        "role": "Arp/Texture (arp: polysynth)",
+        "track": "arp",
+        "instrument": "polysynth"
+      }
+    ]
+  },
+  "files": {
+    "wav": "C:\\Users\\codr9\\dev\\music-skill\\examples\\01_neon_horizon_synthwave\\01_neon_horizon_synthwave.wav",
+    "mp3": "C:\\Users\\codr9\\dev\\music-skill\\examples\\01_neon_horizon_synthwave\\01_neon_horizon_synthwave.mp3",
+    "midi": "C:\\Users\\codr9\\dev\\music-skill\\examples\\01_neon_horizon_synthwave\\01_neon_horizon_synthwave.mid",
+    "abc": "C:\\Users\\codr9\\dev\\music-skill\\examples\\01_neon_horizon_synthwave\\01_neon_horizon_synthwave.abc",
+    "musicxml": "C:\\Users\\codr9\\dev\\music-skill\\examples\\01_neon_horizon_synthwave\\01_neon_horizon_synthwave.musicxml",
+    "score_json": "C:\\Users\\codr9\\dev\\music-skill\\examples\\01_neon_horizon_synthwave\\01_neon_horizon_synthwave_score.json",
+    "rehearsal_json": "C:\\Users\\codr9\\dev\\music-skill\\examples\\01_neon_horizon_synthwave\\01_neon_horizon_synthwave_rehearsal.json",
+    "analysis_png": "C:\\Users\\codr9\\dev\\music-skill\\examples\\01_neon_horizon_synthwave\\01_neon_horizon_synthwave_analysis.png",
+    "qa_json": "C:\\Users\\codr9\\dev\\music-skill\\examples\\01_neon_horizon_synthwave\\01_neon_horizon_synthwave_qa_report.json"
+  }
+}

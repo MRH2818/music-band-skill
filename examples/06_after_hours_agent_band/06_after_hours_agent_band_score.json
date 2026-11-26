@@ -1,0 +1,536 @@
+{
+  "title": "After Hours Ensemble (Multi-Agent Band Session)",
+  "genre": "Multi-Agent Soul / Synth-Funk Jam",
+  "description": "Composed and rehearsed by 5 separate LLM Band Member Agents (Keyboardist, Drummer, Bassist, Lead Vocalist, Lead Guitarist) under the direction of a Conductor Agent.",
+  "key": "A",
+  "scale": "natural_minor",
+  "bpm": 112,
+  "swing": 0.12,
+  "humanize_timing": 0.005,
+  "humanize_velocity": 5,
+  "seed": 707,
+  "llm_band_transcript": {
+    "keyboardist_take1": {
+      "chords": [
+        "Am9",
+        "G6",
+        "Fmaj9",
+        "Em7",
+        "Dm9",
+        "Cmaj9",
+        "Bm7b5",
+        "E7alt"
+      ],
+      "notes_to_band": "Rhodes (`epiano`) comping with `lofi_comp` syncopated hits (beats 1, 3, and the 'and' of 4) and gentle upward chord rolls at 112 BPM in A Natural Minor. Progression features a continuous stepwise diatonic bass descent from bars 1-7 (A-G-F-E-D-C-B) into an altered dominant turnaround (E7alt) in bar 8 back to Am9. Voicings stay in the warm C3-E5 mid-register using rootless/shell 3rds, 7ths, and 9ths (avoiding low-mid mud below ~180 Hz so the bassist owns the root motion, and keeping the top voice clear below the lead melody/vocals). Common-tone voice-leading centers around B, C, E, and G across bars 1-6, tightening to F-A-D->G#-C-D-F on Bm7b5->E7alt for a soulful neo-soul/late-night jazz resolution.",
+      "rhythm_style": "lofi_comp"
+    },
+    "drummer_take1": {
+      "drum_style": "lofi_chillhop",
+      "kick_pocket_description": "At 112 BPM in 4/4 (16th-note grid, steps 0-15 per bar), the `lofi_chillhop` boom-bap kick anchors beat 1 cleanly (step 0 / beat 1.0, strong velocity) to lock in with the Keyboardist's downbeat Rhodes roll and root motion, then drops a syncopated ghosted pickup on the 'a' of beat 2 (step 7 / beat 2.75) that pushes gently into the Keyboardist's beat-3 comp hit, and lands again on the 'and' of beat 3 (step 10 / beat 3.5) to create a wide, laid-back pocket ahead of the Keyboardist's 'and' of 4 pickup. Meanwhile, a slightly behind-the-beat snare/rimshot layer sits on beats 2 and 4 (steps 4 and 12, nudged +0.03 beats late) with occasional soft snare ghost notes on the 'a' of 4 (step 15) and relaxed 8th-note closed hats\u2014leaving beat 1.0 and the 'and' of 3 (beat 3.5) as primary kick-bass lock points and giving the Bassist open space through beat 4 to walk or resolve cleanly into the next bar (especially across the Bm7b5 -> E7alt -> Am9 turnaround)."
+    },
+    "bassist_take1": {
+      "bass_style": "boom_bap",
+      "instrument": "upright_bass",
+      "listening_note": "Choosing upright_bass with the boom_bap style pairs a warm, woody acoustic low end with the Keyboardist's rolled Rhodes jazz voicings and the Drummer's dusty 112 BPM lofi_chillhop pocket. Rather than fighting the groove with steady 16ths or straight quarter-note walking that skips syncopated kick hits, the boom_bap pattern locks directly onto the Drummer's primary kick transients while leaving space around the laid-back snare and Rhodes pickups:\n\n1. Beat 1.0 (step 0 / offset 0.0): Anchors firmly with a strong root note (A -> G -> F -> E -> D -> C -> B -> E) locked dead-on to the heavy downbeat kick transient and the Keyboardist's rolled Rhodes downbeat.\n2. 'And' of Beat 2 (step 6 / offset 1.5) into 'a' of Beat 2 (step 7 / beat 2.75): After giving the behind-the-beat beat-2 snare/rimshot (+0.03 beats late) room to breathe, the bass steps to the chord fifth on the 'and' of 2 as a melodic handoff into the Drummer's ghosted step-7 kick pickup, propelling the groove into the Keyboardist's beat-3 comp hit.\n3. 'And' of Beat 3 (step 10 / offset 2.5 / beat 3.5): Drops back onto the root in tight unison with the Drummer's secondary boom-bap kick hit, cementing the wide, laid-back pocket.\n4. Beat 4 Pocket & Turnaround Resolution: Letting that beat-3.5 root sustain and taper through beat 4 avoids colliding with the +0.03-late beat-4 snare/rimshot, the optional step-15 ('a' of 4) ghost snare, and the Keyboardist's 'and' of 4 pickup\u2014keeping the low end open so the ii\u00f87\u2013V7alt\u2013i9 turnaround (Bm7b5 -> E7alt -> Am9, B -> E -> A) resolves cleanly onto bar 1's kick."
+    },
+    "vocalist_take1": {
+      "listening_note": "Laid-back 16-note lofi chillhop vocal melody in A Natural Minor across four 2-bar phrases (beats 0.5\u20136.0, 8.5\u201314.0, 16.5\u201322.0, and 24.5\u201330.0), singing chord-tone hooks over Am9\u2013G6\u2013Fmaj9\u2013Em7\u2013Dm9\u2013Cmaj9\u2013Bm7b5\u2013E7alt with expressive vowel formants and full 2-to-2.5-beat breathing gaps at beats 6\u20138, 14\u201316, 22\u201324, and 30\u201332 for lead guitar call-and-response fills.",
+      "notes": [
+        {
+          "degree": 5,
+          "duration_beats": 1,
+          "start_beat": 0.5,
+          "velocity": 82,
+          "vowel": "oh"
+        },
+        {
+          "degree": 7,
+          "duration_beats": 0.5,
+          "start_beat": 1.5,
+          "velocity": 78,
+          "vowel": "ah"
+        },
+        {
+          "degree": 8,
+          "duration_beats": 1.5,
+          "start_beat": 2,
+          "velocity": 88,
+          "vowel": "ah"
+        },
+        {
+          "degree": 7,
+          "duration_beats": 1,
+          "start_beat": 4,
+          "velocity": 84,
+          "vowel": "oh"
+        },
+        {
+          "degree": 5,
+          "duration_beats": 1,
+          "start_beat": 5,
+          "velocity": 76,
+          "vowel": "oo"
+        },
+        {
+          "degree": 3,
+          "duration_beats": 1,
+          "start_beat": 8.5,
+          "velocity": 80,
+          "vowel": "eh"
+        },
+        {
+          "degree": 5,
+          "duration_beats": 1.5,
+          "start_beat": 9.5,
+          "velocity": 85,
+          "vowel": "ee"
+        },
+        {
+          "degree": 6,
+          "duration_beats": 1,
+          "start_beat": 11,
+          "velocity": 82,
+          "vowel": "ah"
+        },
+        {
+          "degree": 5,
+          "duration_beats": 2,
+          "start_beat": 12,
+          "velocity": 79,
+          "vowel": "oh"
+        },
+        {
+          "degree": 4,
+          "duration_beats": 1,
+          "start_beat": 16.5,
+          "velocity": 83,
+          "vowel": "oh"
+        },
+        {
+          "degree": 5,
+          "duration_beats": 0.5,
+          "start_beat": 17.5,
+          "velocity": 79,
+          "vowel": "eh"
+        },
+        {
+          "degree": 6,
+          "duration_beats": 1.5,
+          "start_beat": 18,
+          "velocity": 87,
+          "vowel": "ah"
+        },
+        {
+          "degree": 5,
+          "duration_beats": 2,
+          "start_beat": 20,
+          "velocity": 81,
+          "vowel": "ee"
+        },
+        {
+          "degree": 4,
+          "duration_beats": 1.5,
+          "start_beat": 24.5,
+          "velocity": 85,
+          "vowel": "oo"
+        },
+        {
+          "degree": 2,
+          "duration_beats": 1.5,
+          "start_beat": 26,
+          "velocity": 80,
+          "vowel": "eh"
+        },
+        {
+          "degree": 5,
+          "duration_beats": 2,
+          "start_beat": 28,
+          "velocity": 88,
+          "vowel": "ah"
+        }
+      ]
+    },
+    "guitarist_take1": {
+      "listening_note": "Placed four 3-note call-and-response guitar licks strictly inside the vocalist's breathing gaps (beats 6.25-8.25 over G6, 14.25-16.0 over Em7, 22.25-24.25 over Cmaj9, and 30.25-32.0 over E7alt) using A Natural Minor degrees 2-10 to voice-lead into each upcoming chord without overlapping any vocal phrase.",
+      "notes": [
+        {
+          "degree": 7,
+          "duration_beats": 0.75,
+          "start_beat": 6.25,
+          "velocity": 74
+        },
+        {
+          "degree": 9,
+          "duration_beats": 0.5,
+          "start_beat": 7,
+          "velocity": 80
+        },
+        {
+          "degree": 8,
+          "duration_beats": 0.75,
+          "start_beat": 7.5,
+          "velocity": 76
+        },
+        {
+          "degree": 9,
+          "duration_beats": 0.5,
+          "start_beat": 14.25,
+          "velocity": 78
+        },
+        {
+          "degree": 7,
+          "duration_beats": 0.5,
+          "start_beat": 14.75,
+          "velocity": 74
+        },
+        {
+          "degree": 5,
+          "duration_beats": 0.75,
+          "start_beat": 15.25,
+          "velocity": 72
+        },
+        {
+          "degree": 7,
+          "duration_beats": 0.75,
+          "start_beat": 22.25,
+          "velocity": 76
+        },
+        {
+          "degree": 10,
+          "duration_beats": 0.5,
+          "start_beat": 23,
+          "velocity": 84
+        },
+        {
+          "degree": 9,
+          "duration_beats": 0.75,
+          "start_beat": 23.5,
+          "velocity": 78
+        },
+        {
+          "degree": 6,
+          "duration_beats": 0.5,
+          "start_beat": 30.25,
+          "velocity": 82
+        },
+        {
+          "degree": 4,
+          "duration_beats": 0.5,
+          "start_beat": 30.75,
+          "velocity": 77
+        },
+        {
+          "degree": 2,
+          "duration_beats": 0.75,
+          "start_beat": 31.25,
+          "velocity": 75
+        }
+      ]
+    },
+    "conductor_feedback": {
+      "bassist_feedback": "1. **Fix the `Bm7b5` & `E7alt` Harmonic Clashes (Bars 7\u20138)**: The default `boom_bap` pattern plays a perfect 5th (`root + 7`) on beat `1.5`. On Bar 7 (`Bm7b5`), that produces **`F#`**, clashing directly with the chord's diminished 5th (**`F` natural**) and A Natural Minor. Play **`F` natural (`b5`)** or **`D` (`b3`)** on Bar 7 instead. On Bar 8 (`E7alt`), replace the static perfect 5th `B` (which rubs against `E7alt`'s `#5/b13` `C`) with a turnaround tone or stepwise/chromatic walk (`E -> D -> G#` or `F -> E`) into Bar 1 `Am9`.\n2. **Lock Beat-2 Kick-Bass Pocket (`1.5` vs. `1.75`)**: Your downbeat (`0.0`) and `'and'`-of-3 (`2.5`) lock cleanly with the Drummer, but your second note at `1.5` (`'and'` of 2) lands a 16th note *ahead* of the Drummer's `lofi_chillhop` ghosted kick pickup at `1.75` (`'a'` of 2), creating a recurring flam. Shift your second hit to `1.75` (or agree with the Drummer on `1.5`) so the upright transient and kick punch fuse.\n3. **Preserve Beat-4 Open Space & Turnaround Walk**: Your `2.5` note rings slightly past beat 4 (`~3.625` beats into the bar), crowding the Rhodes `3.5` pickup. Shorten the `2.5` note to `~0.9` beats in Bars 1\u20136 to leave beat 4 open, and reserve active beat-4 approach notes specifically for Bars 7\u20138 (`Bm7b5 -> E7alt -> Am9`).",
+      "drummer_feedback": "1. **Resolve the Beat-2 Kick-Bass 16th-Note Flam**: Your `lofi_chillhop` kick on `step 7` (`1.75`, `'a'` of beat 2) lands one 16th note after the Bassist's `boom_bap` hit at `1.5` (`'and'` of beat 2). Either keep `step 7` (`1.75`) and cue the Bassist to shift there, or pull your pickup kick to `step 6` (`1.5`) on Bars 1\u20133 and 5\u20136 while saving the pushed `step 7` (`1.75`) feel for turnaround/lift bars.\n2. **Shape the 8-Bar Form with Subtle Turnaround Cues**: Right now every bar runs the exact same loop. Keep beat 4 open in Bars 1\u20137, but add a light open-hat or rimshot lift into Bar 5 (`Dm9`) and a soft brush/ghost-snare turnaround (`steps 13\u201315`) at the end of Bar 8 (`E7alt`) to propel the band cleanly back to Bar 1 `Am9`.\n3. **Clear Space for Guitar Phrase Endings**: On even bars (Bars 2, 4, 6, 8) when the Guitarist finishes a response near beat 4, suppress or soften the optional `step 15` (`3.75`) snare ghost note so it doesn't clutter the breath right before the Vocalist's next bar.",
+      "guitarist_feedback": "1. **Fix the `E7alt` Clash at Bar 8 (`beat 31.25`)**: Your Bar 8 opening (`F` = `b9` at `30.25`, `D` = `b7` at `30.75`) fits `E7alt` great, but your final sustained note (`degree 2` = **`B`**, `31.25\u201332.0`) is the natural 5th and clashes against the **`C` (`#5/b13`)** in the Keyboardist's `E7alt` voicing. Resolve to **`C` (degree 3)** or step up through **`G#`** toward **`A`** so your turnaround reinforces the altered dominant tension.\n2. **Trim Barline Spillovers in Bars 2 & 6**: Your `7.5` (`dur=0.75`) and `23.5` (`dur=0.75`) notes hang `0.25` beats across the barline to `8.25` and `24.25`, colliding with the Rhodes `'and'`-of-4 pickup (`7.5`, `23.5`) and leaving only a 16th-note (`0.25` beat) breath before the Vocalist enters at `8.5` and `24.5`. Shorten those final notes to `0.5` beats (ending cleanly at `8.0` and `24.0`).\n3. **Break the Identical `+2.25` Entry Pattern**: All four fills enter on the exact same 16th subdivision (`'e'` of beat 3: `6.25`, `14.25`, `22.25`, `30.25`) with nearly identical 3-note rhythms. Vary your phrasing\u2014for example, enter on beat 3 (`14.0` / `22.0`) with a 2-note slide or a syncopated 4-note pickup in Bar 4 or Bar 6\u2014and play slightly softer around `7.5`/`23.5` if the Rhodes keeps its `3.5` pickup.",
+      "keyboardist_feedback": "1. **Align Mid-Bar Comping with the Kick-Bass Pocket**: `lofi_comp` hits (`0.0`, `2.0`, `3.5`) in every bar. Shifting the beat-3 hit (`2.0`) to anticipate on `2.5` (`'and'` of 3) in alternating bars (e.g., Bars 2 and 6) will lock tighter with the Drummer's `step 10` (`2.5`) kick and the Bassist's third note.\n2. **Create Space on Even Bars for the Guitar & Turnaround**: Your `'and'`-of-4 pickup (`3.5`) collides directly with the Guitarist's final note starts in Bars 2 (`7.5`) and 6 (`23.5`) and crowds the Bassist's turnaround space. Drop or soften the `3.5` pickup on Bars 2, 4, and 6 (and keep it gentle in Bar 8) so the call-and-response and `Bm7b5 -> E7alt -> Am9` bass resolution breathe cleanly.\n3. **Protect Vocal Headroom & Highlight `E7alt` Color**: Keep your top Rhodes voice tucked below the Vocalist's `E\u2013A` register during Bars 1, 3, 5, and 7 (especially on beat 3 where you both strike `A`/`F`/`D`), and make sure the altered tones of `E7alt` (`G#`, `C`, `D`, `F`) speak clearly in the middle register on Bar 8 so the cadence back to `Am9` lands with conviction.",
+      "overall_assessment": "Take 1 of 'After Hours Ensemble' (A Natural Minor, 112 BPM) establishes a cohesive 8-bar lo-fi jazz-hop harmonic arc (`Am9 -> G6 -> Fmaj9 -> Em7 -> Dm9 -> Cmaj9 -> Bm7b5 -> E7alt`), clean macro call-and-response separation between the Vocalist and Guitarist (zero direct overlap), and a strong `lofi_chillhop` drum pocket. However, three clear friction points keep Take 1 from locking tightly:\n\n1. **Critical Harmonic Clashes on the Turnaround (Bars 7\u20138)**: The Bassist's `boom_bap` style plays a generic perfect 5th (`root + 7`) on `Bm7b5` (Bar 7), sounding an out-of-key **`F#`** against the chord's diminished fifth **`F`**, while the Guitarist lands on natural 5th **`B`** at `beat 31.25` against the Rhodes's `#5/b13` (**`C`**) on `E7alt` (Bar 8).\n2. **Beat-2 Kick-Bass Pocket Mismatch**: The Drummer's `lofi_chillhop` kick pickup lands on `1.75` (`step 7`, `'a'` of beat 2), one 16th note behind the Bassist's `boom_bap` second hit at `1.5` (`'and'` of beat 2), creating a recurring flam every bar, while the Bassist's `2.5` sustain runs past `3.6` and crowds beat 4.\n3. **Symmetrical Phrasing & Beat-4 Congestion**: The Vocalist relies heavily on degree `5` (`E` on 7 of 16 notes, including 3 of 4 phrase endings) with near-identical 2-bar rhythms; the Guitarist enters identically on `+2.25` in every even bar and spills across barlines (`8.25`, `24.25`) right onto the Rhodes's `3.5` pickup (`7.5`, `23.5`).\n\nTightening the beat-2 kick-bass alignment, fixing the `Bm7b5`/`E7alt` chord tones, trimming barline/beat-4 crowding, and adding dynamic/rhythmic variety across the 8-bar form will make Take 2 lock in cleanly.",
+      "vocalist_feedback": "1. **Vary Target Notes Beyond Degree 5 (`E`)**: Seven of your 16 notes land on `E` (degree 5), and 3 of your 4 phrase endings (`Em7` at beat 12, `Cmaj9` at beat 20, `E7alt` at beat 28) settle statically on `E` for 2 full beats. Vary your resolutions\u2014for example, land on the 7th/9th (`D` on `Em7` or `B`/`D` on `Cmaj9`)\u2014and in **Bar 8 (`E7alt`, beat 28)** move off the static `E` (`'ah'`) onto an active tension tone (`F` b9 or `D` b7) so the turnaround pulls strongly into Bar 1 `Am9`.\n2. **Break Up the Identical 2-Bar Rhythmic Template**: All four phrases follow nearly the exact same contour (entering on `+0.5`, peaking in bar 1, settling on downbeat `+0.0` of bar 2). Shift one phrase entry earlier or later (e.g., anticipate Bar 5 `Dm9` on beat `15.5` or syncopate across beat 3 in Bar 3) to sound more conversational with the Rhodes and Guitar.\n3. **Widen Your Dynamic Arc**: Your velocities stay tightly clustered (`76\u201388`). Pull back slightly on Bar 4 (`Em7`) and build intensity through Bars 5\u20137 (`Dm9 -> Cmaj9 -> Bm7b5`) up toward `92\u201396` so the 8-bar progression has an unmistakable peak and release."
+    },
+    "vocalist_take2_revision": "Replaced static degree-5 (E) phrase endings with chord-tone 5th/7th/maj7/altered resolutions (D on G6 and Em7, High B on Cmaj9, and active F b9 -> D b7 movement on E7alt), varied each 2-bar rhythmic contour (downbeat entry and beat-3 syncopation in Bars 3-4, delayed beat-2 climb in Bar 5, active turnaround in Bar 8), widened the dynamic arc (68 on Em7 building to 96 on Bm7b5), and preserved clean breathing gaps across beats 5.5-8.0, 13.5-17.0, 21.5-24.5, and 30.0-32.0.",
+    "guitarist_take2_revision": "1) Fixed the Bar 8 E7alt clash by resolving the sustained turnaround note at 31.25-32.0 to degree 3 (C, #5/b13) instead of degree 2 (B), following F (b9) and D (b7). 2) Trimmed Bar 2 (7.5-8.0) and Bar 6 (23.5-24.0) final notes to 0.5 beats so they end cleanly on the barlines without spilling into the vocalist's 8.5/24.5 entries, and softened those 7.5/23.5 pickup notes to velocity 68 to blend under the Rhodes 'and'-of-4 pickups. 3) Broke the uniform +2.25 entry pattern across the four fills: Bar 2 enters at 6.25 (3 notes), Bar 4 enters on beat 3 (14.0) with a gentle 2-note answer ending at 15.25 to leave room for a potential Bar 5 vocal anticipation at 15.5, Bar 6 enters at 22.0 with a syncopated 4-note pickup peaking at velocity 84, and Bar 8 enters at 30.5 ('and' of beat 3) into the altered turnaround."
+  },
+  "tracks": {
+    "rhodes": {
+      "instrument": "epiano",
+      "gain": 0.8,
+      "pan": -0.15,
+      "chorus": 0.28,
+      "reverb": 0.25,
+      "sidechain": 0.35
+    },
+    "vocals": {
+      "instrument": "vocal_lead",
+      "gain": 0.85,
+      "pan": 0.0,
+      "chorus": 0.22,
+      "delay": 0.24,
+      "reverb": 0.3
+    },
+    "guitar": {
+      "instrument": "pluck_guitar",
+      "gain": 0.76,
+      "pan": 0.25,
+      "delay": 0.22,
+      "reverb": 0.28
+    },
+    "bass": {
+      "instrument": "upright_bass",
+      "gain": 0.88,
+      "pan": 0.0,
+      "reverb": 0.08,
+      "sidechain": 0.45
+    },
+    "drums": {
+      "instrument": "drums",
+      "gain": 0.9,
+      "pan": 0.0,
+      "reverb": 0.12
+    }
+  },
+  "sections": [
+    {
+      "name": "Intro - Rhythm Section Groove Check",
+      "chords": [
+        "Am9",
+        "G6",
+        "Fmaj9",
+        "Em7"
+      ],
+      "beats_per_chord": 4.0,
+      "layers": {
+        "chords_track": {
+          "track": "rhodes",
+          "rhythm": "lofi_comp",
+          "velocity": 82
+        },
+        "bass": {
+          "track": "bass",
+          "style": "boom_bap",
+          "octave": 2
+        },
+        "drums": {
+          "track": "drums",
+          "style": "lofi_chillhop",
+          "mode": "kick_and_hats"
+        }
+      }
+    },
+    {
+      "name": "Main Groove - Full Band Vocal & Guitar Call-and-Response",
+      "chords": [
+        "Am9",
+        "G6",
+        "Fmaj9",
+        "Em7",
+        "Dm9",
+        "Cmaj9",
+        "Bm7b5",
+        "E7alt"
+      ],
+      "beats_per_chord": 4.0,
+      "layers": {
+        "chords_track": {
+          "track": "rhodes",
+          "rhythm": "lofi_comp",
+          "velocity": 88
+        },
+        "bass": {
+          "track": "bass",
+          "style": "boom_bap",
+          "octave": 2
+        },
+        "drums": {
+          "track": "drums",
+          "style": "lofi_chillhop",
+          "mode": "full"
+        },
+        "melody": {
+          "track": "vocals",
+          "octave": 5,
+          "degrees": [
+            [
+              3,
+              0.5,
+              1.0,
+              76,
+              "oh"
+            ],
+            [
+              7,
+              1.5,
+              1.0,
+              80,
+              "eh"
+            ],
+            [
+              8,
+              2.5,
+              1.5,
+              85,
+              "ah"
+            ],
+            [
+              4,
+              4.0,
+              1.5,
+              78,
+              "oo"
+            ],
+            [
+              6,
+              8.0,
+              1.5,
+              78,
+              "ah"
+            ],
+            [
+              5,
+              9.5,
+              1.0,
+              76,
+              "ee"
+            ],
+            [
+              3,
+              10.5,
+              1.5,
+              74,
+              "eh"
+            ],
+            [
+              4,
+              12.0,
+              1.5,
+              68,
+              "oo"
+            ],
+            [
+              4,
+              17.0,
+              1.0,
+              82,
+              "oh"
+            ],
+            [
+              6,
+              18.0,
+              1.0,
+              86,
+              "ah"
+            ],
+            [
+              8,
+              19.0,
+              1.0,
+              91,
+              "ee"
+            ],
+            [
+              9,
+              20.0,
+              1.5,
+              93,
+              "ah"
+            ],
+            [
+              8,
+              24.5,
+              1.5,
+              96,
+              "ah"
+            ],
+            [
+              6,
+              26.0,
+              1.5,
+              92,
+              "oh"
+            ],
+            [
+              6,
+              28.0,
+              1.0,
+              88,
+              "eh"
+            ],
+            [
+              4,
+              29.0,
+              1.0,
+              80,
+              "oo"
+            ]
+          ]
+        },
+        "counter_melody": {
+          "track": "guitar",
+          "octave": 5,
+          "degrees": [
+            [
+              7,
+              6.25,
+              0.75,
+              74
+            ],
+            [
+              9,
+              7.0,
+              0.5,
+              78
+            ],
+            [
+              8,
+              7.5,
+              0.5,
+              68
+            ],
+            [
+              9,
+              14.0,
+              0.5,
+              72
+            ],
+            [
+              7,
+              14.5,
+              0.75,
+              66
+            ],
+            [
+              7,
+              22.0,
+              0.75,
+              78
+            ],
+            [
+              10,
+              22.75,
+              0.5,
+              84
+            ],
+            [
+              8,
+              23.25,
+              0.25,
+              76
+            ],
+            [
+              9,
+              23.5,
+              0.5,
+              68
+            ],
+            [
+              6,
+              30.5,
+              0.5,
+              82
+            ],
+            [
+              4,
+              31.0,
+              0.25,
+              76
+            ],
+            [
+              3,
+              31.0,
+              0.75,
+              80
+            ]
+          ]
+        }
+      }
+    }
+  ],
+  "slug": "06_after_hours_agent_band"
+}

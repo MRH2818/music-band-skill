@@ -1,0 +1,584 @@
+{
+  "title": "Neon Horizon",
+  "genre": "Synthwave / Outrun",
+  "key": "D",
+  "scale": "natural_minor",
+  "bpm": 116,
+  "swing": 0.0,
+  "humanize_timing": 0.003,
+  "seed": 1984,
+  "tracks": {
+    "pad": {
+      "instrument": "analog_pad",
+      "gain": 0.72,
+      "pan": 0.0,
+      "chorus": 0.35,
+      "reverb": 0.35,
+      "sidechain": 0.55
+    },
+    "arp": {
+      "instrument": "polysynth",
+      "gain": 0.65,
+      "pan": -0.2,
+      "delay": 0.25,
+      "reverb": 0.22,
+      "sidechain": 0.4
+    },
+    "bass": {
+      "instrument": "synth_bass",
+      "gain": 0.88,
+      "pan": 0.0,
+      "reverb": 0.05,
+      "sidechain": 0.6
+    },
+    "lead": {
+      "instrument": "lead_synth",
+      "gain": 0.82,
+      "pan": 0.12,
+      "chorus": 0.25,
+      "delay": 0.3,
+      "reverb": 0.28
+    },
+    "bell": {
+      "instrument": "bell",
+      "gain": 0.55,
+      "pan": 0.28,
+      "delay": 0.28,
+      "reverb": 0.38
+    },
+    "drums": {
+      "instrument": "drums",
+      "gain": 0.95,
+      "pan": 0.0,
+      "reverb": 0.14
+    }
+  },
+  "sections": [
+    {
+      "name": "Intro - Midnight Highway",
+      "chords": [
+        "Dm9",
+        "Bbmaj7",
+        "Gm7",
+        "Asus4",
+        "A7"
+      ],
+      "beats_per_chord": [
+        4.0,
+        4.0,
+        4.0,
+        2.0,
+        2.0
+      ],
+      "layers": {
+        "chords_track": {
+          "track": "pad",
+          "rhythm": "sustained",
+          "velocity": 82
+        },
+        "arp": {
+          "track": "arp",
+          "pattern": "up_down",
+          "step_beats": 0.25,
+          "octave_span": 2,
+          "velocity": 82
+        },
+        "bass": {
+          "track": "bass",
+          "style": "sub_drone",
+          "octave": 2
+        },
+        "drums": {
+          "track": "drums",
+          "style": "synthwave",
+          "mode": "kick_and_hats"
+        }
+      }
+    },
+    {
+      "name": "Verse - Pulse Drive",
+      "chords": [
+        "Dm9",
+        "Bbmaj7",
+        "Fmaj7",
+        "Cadd9",
+        "Dm9",
+        "Gm7",
+        "Bbmaj7",
+        "A7"
+      ],
+      "beats_per_chord": 4.0,
+      "layers": {
+        "chords_track": {
+          "track": "pad",
+          "rhythm": "sustained",
+          "velocity": 86
+        },
+        "arp": {
+          "track": "arp",
+          "pattern": "up",
+          "step_beats": 0.25,
+          "octave_span": 2,
+          "velocity": 86
+        },
+        "bass": {
+          "track": "bass",
+          "style": "driving_16th",
+          "octave": 2
+        },
+        "drums": {
+          "track": "drums",
+          "style": "synthwave",
+          "mode": "full"
+        },
+        "melody": {
+          "track": "lead",
+          "octave": 5,
+          "degrees": [
+            [
+              5,
+              0.0,
+              1.5,
+              102
+            ],
+            [
+              4,
+              1.5,
+              0.5,
+              94
+            ],
+            [
+              3,
+              2.0,
+              1.0,
+              98
+            ],
+            [
+              1,
+              3.0,
+              1.0,
+              92
+            ],
+            [
+              6,
+              4.0,
+              1.5,
+              106
+            ],
+            [
+              5,
+              5.5,
+              0.5,
+              96
+            ],
+            [
+              3,
+              6.0,
+              2.0,
+              100
+            ],
+            [
+              3,
+              8.0,
+              1.5,
+              102
+            ],
+            [
+              5,
+              9.5,
+              0.5,
+              98
+            ],
+            [
+              7,
+              10.0,
+              1.0,
+              106
+            ],
+            [
+              8,
+              11.0,
+              1.0,
+              108
+            ],
+            [
+              7,
+              12.0,
+              1.5,
+              104
+            ],
+            [
+              5,
+              13.5,
+              0.5,
+              96
+            ],
+            [
+              4,
+              14.0,
+              2.0,
+              98
+            ],
+            [
+              5,
+              16.0,
+              1.5,
+              105
+            ],
+            [
+              8,
+              17.5,
+              0.5,
+              110
+            ],
+            [
+              7,
+              18.0,
+              1.0,
+              104
+            ],
+            [
+              5,
+              19.0,
+              1.0,
+              98
+            ],
+            [
+              4,
+              20.0,
+              1.5,
+              102
+            ],
+            [
+              6,
+              21.5,
+              0.5,
+              100
+            ],
+            [
+              5,
+              22.0,
+              2.0,
+              98
+            ],
+            [
+              6,
+              24.0,
+              1.0,
+              104
+            ],
+            [
+              5,
+              25.0,
+              1.0,
+              100
+            ],
+            [
+              4,
+              26.0,
+              1.0,
+              98
+            ],
+            [
+              3,
+              27.0,
+              1.0,
+              96
+            ],
+            [
+              2,
+              28.0,
+              1.5,
+              104
+            ],
+            [
+              3,
+              29.5,
+              0.5,
+              106
+            ],
+            [
+              5,
+              30.0,
+              2.0,
+              112
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "name": "Chorus - Skyline Anthem",
+      "chords": [
+        "Bbmaj7",
+        "Cadd9",
+        "Dm9",
+        "Fmaj7",
+        "Bbmaj7",
+        "Cadd9",
+        "Asus4",
+        "A7",
+        "Dm9"
+      ],
+      "beats_per_chord": [
+        4.0,
+        4.0,
+        4.0,
+        4.0,
+        4.0,
+        4.0,
+        2.0,
+        2.0,
+        4.0
+      ],
+      "layers": {
+        "chords_track": {
+          "track": "pad",
+          "rhythm": "sustained",
+          "velocity": 94
+        },
+        "arp": {
+          "track": "arp",
+          "pattern": "pinky_thumb",
+          "step_beats": 0.25,
+          "octave_span": 2,
+          "velocity": 90
+        },
+        "bass": {
+          "track": "bass",
+          "style": "driving_16th",
+          "octave": 2
+        },
+        "drums": {
+          "track": "drums",
+          "style": "synthwave",
+          "mode": "full"
+        },
+        "melody": {
+          "track": "lead",
+          "octave": 5,
+          "degrees": [
+            [
+              6,
+              0.0,
+              1.5,
+              112
+            ],
+            [
+              8,
+              1.5,
+              0.5,
+              114
+            ],
+            [
+              10,
+              2.0,
+              2.0,
+              118
+            ],
+            [
+              9,
+              4.0,
+              1.5,
+              112
+            ],
+            [
+              7,
+              5.5,
+              0.5,
+              106
+            ],
+            [
+              5,
+              6.0,
+              2.0,
+              108
+            ],
+            [
+              8,
+              8.0,
+              1.5,
+              114
+            ],
+            [
+              7,
+              9.5,
+              0.5,
+              108
+            ],
+            [
+              5,
+              10.0,
+              1.0,
+              104
+            ],
+            [
+              3,
+              11.0,
+              1.0,
+              100
+            ],
+            [
+              5,
+              12.0,
+              1.5,
+              108
+            ],
+            [
+              6,
+              13.5,
+              0.5,
+              106
+            ],
+            [
+              7,
+              14.0,
+              2.0,
+              110
+            ],
+            [
+              6,
+              16.0,
+              1.5,
+              112
+            ],
+            [
+              8,
+              17.5,
+              0.5,
+              115
+            ],
+            [
+              11,
+              18.0,
+              2.0,
+              120
+            ],
+            [
+              10,
+              20.0,
+              1.5,
+              116
+            ],
+            [
+              9,
+              21.5,
+              0.5,
+              112
+            ],
+            [
+              7,
+              22.0,
+              2.0,
+              110
+            ],
+            [
+              8,
+              24.0,
+              1.5,
+              114
+            ],
+            [
+              7,
+              25.5,
+              0.5,
+              110
+            ],
+            [
+              6,
+              26.0,
+              1.0,
+              108
+            ],
+            [
+              5,
+              27.0,
+              1.0,
+              112
+            ],
+            [
+              8,
+              28.0,
+              3.8,
+              118
+            ]
+          ]
+        },
+        "counter_melody": {
+          "track": "bell",
+          "octave": 6,
+          "degrees": [
+            [
+              1,
+              2.0,
+              1.0,
+              88
+            ],
+            [
+              3,
+              3.0,
+              1.0,
+              86
+            ],
+            [
+              2,
+              6.0,
+              1.0,
+              88
+            ],
+            [
+              5,
+              7.0,
+              1.0,
+              90
+            ],
+            [
+              1,
+              10.0,
+              1.0,
+              88
+            ],
+            [
+              5,
+              11.0,
+              1.0,
+              92
+            ],
+            [
+              3,
+              18.0,
+              1.0,
+              90
+            ],
+            [
+              5,
+              19.0,
+              1.0,
+              94
+            ],
+            [
+              2,
+              22.0,
+              1.0,
+              88
+            ],
+            [
+              4,
+              23.0,
+              1.0,
+              86
+            ],
+            [
+              1,
+              28.0,
+              3.5,
+              92
+            ]
+          ]
+        }
+      }
+    }
+  ],
+  "slug": "01_neon_horizon_synthwave",
+  "description": "Driving 116 BPM retrowave anthem in D Minor featuring 4-voice unison analog pads, 16th-note pulse bass, gated drums, and a soaring dual-section lead synth melody."
+}
