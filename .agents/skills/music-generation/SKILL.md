@@ -2,7 +2,7 @@
 name: music-generation
 description: >-
   Composes, rehearses, synthesizes, mixes, and exports complete multi-track
-  12-TET music using a Multi-Agent Band & Conductor architecture. Separate
+  music using a Multi-Agent Band & Conductor architecture. Separate
   band member agents (Keyboardist, Drummer, Bassist, Lead Vocalist, Lead
   Soloist, Arpeggiator) listen to each other's rendered audio stems and note
   timelines, while a Conductor Agent auditions each rehearsal take and gives
@@ -38,14 +38,19 @@ Every composition is performed across multiple rehearsal takes by 6 specialized 
    - Listens directly to `VocalistAgent`'s 16th-note occupancy grid and stem envelope to play **call-and-response** counter-melodies and fills in the vocal breathing gaps, ducking register and velocity while the vocalist is singing.
 6. **`ArpTextureAgent` (Arpeggiator & Rhythmic Texture)**
    - Follows `HarmonyKeysAgent`'s chord voicings and adjusts note gate/velocity so rhythmic textures shimmer without masking vocal/lead transients.
-7. **`ConductorAgent` (Full-Mix & Multi-Stem Audition)**
-   - Listens to all agents' stems and the full mix after each take, scoring:
+7. **`ConductorAgent` (Initial Task Planner & Multi-Stem Audition)**
+   - **Phase 0 (Initial Plan)**: Before Take 1, assesses the musical brief/genre (e.g., Baroque fugue, Classical string quartet, Romantic elegy, or contemporary song) and crafts a `ConductorInitialPlan` specifying:
+     - **Key Chord Progression** per section
+     - **Song Flow & Format** (e.g., Baroque fugue exposition/episodes/stretto or Sonata-Allegro vs. `Intro -> Verse -> Pre-Chorus -> Chorus -> Bridge -> Outro`, or none if through-composed)
+     - **Section Repetition & Vocal Recurrence Plan** (Conductor decides how sections repeat—e.g., Choruses repeat the core vocal hook closely with subtle final-chorus variation, Pre-Choruses recur consistently, Bridges contrast, or fugue subject/theme recurrence)
+     - **Initial Stylistic Directives** (e.g., "stay in strict counterpoint" for Baroque, "light Alberti accompaniment" for Classical, "sweeping cantabile phrasing" for Romantic, or "lock kick-bass pocket" for groove tracks)
+   - **Take Audition**: Listens to all agents' stems and the full mix after each take, scoring:
      - **Kick-Bass Pocket Lock (%)**
      - **Vocal vs. Lead Call-and-Response Separation (%)**
      - **Harmonic & Scale Consonance (%)**
      - **Spectral & Register Balance (%)**
      - **Section Dynamic Contrast (%)**
-   - Issues targeted `ConductorFeedback` directives to each band member agent for Take 2, and exports the full transcript to `<slug>_rehearsal.json`.
+   - Issues targeted `ConductorFeedback` directives to each band member agent for Take 2, and exports the full plan and transcript to `<slug>_rehearsal.json`.
 
 ---
 

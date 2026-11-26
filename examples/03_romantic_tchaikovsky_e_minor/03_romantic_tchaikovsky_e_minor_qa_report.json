@@ -1,0 +1,73 @@
+{
+  "title": "Elegy in E Minor",
+  "key": "E natural_minor",
+  "bpm": 108.0,
+  "duration_sec": 122.21,
+  "total_notes": 1355,
+  "pitched_notes": 1355,
+  "drum_hits": 0,
+  "tracks": [
+    "celesta",
+    "cello_bass",
+    "lead_strings",
+    "piano",
+    "strings"
+  ],
+  "peak_dbfs": -0.8,
+  "rms_dbfs": -12.65,
+  "crest_factor_db": 11.85,
+  "stereo_correlation": 0.172,
+  "scale_adherence_ratio": 0.956,
+  "is_clipping": false,
+  "has_nan_or_inf": false,
+  "status": "PASS",
+  "rehearsal_summary": {
+    "num_takes": 2,
+    "initial_synergy_score": 93.5,
+    "final_synergy_score": 94.2,
+    "synergy_improvement": 0.7,
+    "band_roster": [
+      {
+        "agent": "HarmonyKeysAgent",
+        "role": "Keyboardist (strings: strings)",
+        "track": "strings",
+        "instrument": "strings"
+      },
+      {
+        "agent": "BassistAgent",
+        "role": "Bassist (cello_bass: upright_bass)",
+        "track": "cello_bass",
+        "instrument": "upright_bass"
+      },
+      {
+        "agent": "VocalistAgent",
+        "role": "Vocal/Melody Lead (lead_strings: strings)",
+        "track": "lead_strings",
+        "instrument": "strings"
+      },
+      {
+        "agent": "LeadSoloistAgent",
+        "role": "Lead Soloist (celesta: bell)",
+        "track": "celesta",
+        "instrument": "bell"
+      },
+      {
+        "agent": "ArpTextureAgent",
+        "role": "Arp/Texture (piano: piano)",
+        "track": "piano",
+        "instrument": "piano"
+      }
+    ]
+  },
+  "files": {
+    "wav": "C:\\Users\\codr9\\dev\\music-skill\\examples\\03_romantic_tchaikovsky_e_minor\\03_romantic_tchaikovsky_e_minor.wav",
+    "mp3": "C:\\Users\\codr9\\dev\\music-skill\\examples\\03_romantic_tchaikovsky_e_minor\\03_romantic_tchaikovsky_e_minor.mp3",
+    "midi": "C:\\Users\\codr9\\dev\\music-skill\\examples\\03_romantic_tchaikovsky_e_minor\\03_romantic_tchaikovsky_e_minor.mid",
+    "abc": "C:\\Users\\codr9\\dev\\music-skill\\examples\\03_romantic_tchaikovsky_e_minor\\03_romantic_tchaikovsky_e_minor.abc",
+    "musicxml": "C:\\Users\\codr9\\dev\\music-skill\\examples\\03_romantic_tchaikovsky_e_minor\\03_romantic_tchaikovsky_e_minor.musicxml",
+    "score_json": "C:\\Users\\codr9\\dev\\music-skill\\examples\\03_romantic_tchaikovsky_e_minor\\03_romantic_tchaikovsky_e_minor_score.json",
+    "rehearsal_json": "C:\\Users\\codr9\\dev\\music-skill\\examples\\03_romantic_tchaikovsky_e_minor\\03_romantic_tchaikovsky_e_minor_rehearsal.json",
+    "analysis_png": "C:\\Users\\codr9\\dev\\music-skill\\examples\\03_romantic_tchaikovsky_e_minor\\03_romantic_tchaikovsky_e_minor_analysis.png",
+    "qa_json": "C:\\Users\\codr9\\dev\\music-skill\\examples\\03_romantic_tchaikovsky_e_minor\\03_romantic_tchaikovsky_e_minor_qa_report.json"
+  }
+}

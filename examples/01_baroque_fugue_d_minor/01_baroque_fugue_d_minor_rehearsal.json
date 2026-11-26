@@ -1,0 +1,295 @@
+{
+  "band_roster": [
+    {
+      "agent": "HarmonyKeysAgent",
+      "role": "Keyboardist (strings: strings)",
+      "track": "strings",
+      "instrument": "strings"
+    },
+    {
+      "agent": "BassistAgent",
+      "role": "Bassist (continuo: upright_bass)",
+      "track": "continuo",
+      "instrument": "upright_bass"
+    },
+    {
+      "agent": "VocalistAgent",
+      "role": "Vocal/Melody Lead (soprano: piano)",
+      "track": "soprano",
+      "instrument": "piano"
+    },
+    {
+      "agent": "LeadSoloistAgent",
+      "role": "Lead Soloist (alto: strings)",
+      "track": "alto",
+      "instrument": "strings"
+    },
+    {
+      "agent": "ArpTextureAgent",
+      "role": "Arp/Texture (harpsichord: pluck_guitar)",
+      "track": "harpsichord",
+      "instrument": "pluck_guitar"
+    }
+  ],
+  "conductor": "ConductorAgent (Initial Planner & Multi-Stem Audition)",
+  "initial_plan": {
+    "style_assessment": "Baroque polyphonic idiom detected ('Baroque 4-Voice Fugue'): prioritize strict voice independence, imitative counterpoint, clear harmonic rhythm, and crisp continuo articulation.",
+    "key_and_scale": "D harmonic_minor",
+    "bpm": 104.0,
+    "song_format": "Baroque Polyphonic / Fugue Form (no pop verse/chorus/bridge): Exposition - Subject & Real Answer -> Episode I - Circle of Fifths Sequence -> Middle Entry & Stretto -> Climax - Dominant Pedal & Picardy Cadence",
+    "section_repetition_plan": "Thematic recurrence via fugue subject & real answer across voices (exposition, middle entry, stretto) with contrasting sequential episodes.",
+    "key_chord_progression": [
+      {
+        "section": "Exposition - Subject & Real Answer",
+        "chords": [
+          "Dm",
+          "Dm",
+          "Gm",
+          "A7",
+          "Am",
+          "Dm",
+          "E7",
+          "Am",
+          "Dm",
+          "Gm",
+          "C7",
+          "F",
+          "Bb",
+          "Edim",
+          "A7",
+          "Dm"
+        ]
+      },
+      {
+        "section": "Episode I - Circle of Fifths Sequence",
+        "chords": [
+          "Dm",
+          "Gm",
+          "C7",
+          "Fmaj7",
+          "Bb",
+          "Edim",
+          "A7",
+          "Dm",
+          "Gm",
+          "C7",
+          "F",
+          "A7"
+        ]
+      },
+      {
+        "section": "Middle Entry & Stretto",
+        "chords": [
+          "Gm",
+          "Cm",
+          "D7",
+          "Gm",
+          "Am",
+          "Dm",
+          "G7",
+          "C",
+          "Bb",
+          "Gm",
+          "A7",
+          "Dm"
+        ]
+      },
+      {
+        "section": "Climax - Dominant Pedal & Picardy Cadence",
+        "chords": [
+          "Dm",
+          "Bb",
+          "Gm",
+          "A7",
+          "Dm",
+          "Gm",
+          "Edim",
+          "A7",
+          "A7",
+          "A7",
+          "Dm",
+          "D"
+        ]
+      }
+    ],
+    "song_flow": [
+      {
+        "order": 1,
+        "section": "Exposition - Subject & Real Answer",
+        "bars": 16.0,
+        "beats": 64.0
+      },
+      {
+        "order": 2,
+        "section": "Episode I - Circle of Fifths Sequence",
+        "bars": 12.0,
+        "beats": 48.0
+      },
+      {
+        "order": 3,
+        "section": "Middle Entry & Stretto",
+        "bars": 12.0,
+        "beats": 48.0
+      },
+      {
+        "order": 4,
+        "section": "Climax - Dominant Pedal & Picardy Cadence",
+        "bars": 12.0,
+        "beats": 48.0
+      }
+    ],
+    "style_directives": [
+      {
+        "target_agent": "HarmonyKeysAgent",
+        "role": "Keyboardist (strings: strings)",
+        "issue_detected": "Pre-rehearsal stylistic brief (Baroque counterpoint).",
+        "directive_summary": "Stay in strict counterpoint: preserve voice independence, avoid parallel 5ths/8ves, and keep inner harmony transparent beneath the fugue subject.",
+        "adjustments": {
+          "duck_under_vocals": true
+        }
+      },
+      {
+        "target_agent": "LeadSoloistAgent",
+        "role": "Lead Soloist (alto: strings)",
+        "issue_detected": "Pre-rehearsal stylistic brief (Baroque imitative voices).",
+        "directive_summary": "Stay in counterpoint with the primary voice: articulate the real answer, countersubject, and stretto entries clearly without masking the soprano subject.",
+        "adjustments": {
+          "strict_call_and_response": true
+        }
+      },
+      {
+        "target_agent": "ArpTextureAgent",
+        "role": "Arp/Texture (harpsichord: pluck_guitar)",
+        "issue_detected": "Pre-rehearsal stylistic brief (Harpsichord clarity).",
+        "directive_summary": "Articulate crisp Baroque harpsichord subdivisions with slightly detached gate so contrapuntal lines stay transparent.",
+        "adjustments": {
+          "gate_scale": 0.78
+        }
+      }
+    ]
+  },
+  "num_takes": 2,
+  "initial_synergy_score": 92.8,
+  "final_synergy_score": 93.7,
+  "synergy_improvement": 0.9,
+  "takes": [
+    {
+      "take_number": 1,
+      "overall_synergy_score": 92.8,
+      "kick_bass_pocket_score": 92.0,
+      "vocal_lead_separation_score": 97.5,
+      "harmonic_consonance_score": 93.4,
+      "spectral_balance_score": 94.9,
+      "dynamic_contrast_score": 84.7,
+      "listening_logs": [
+        {
+          "listener_agent": "HarmonyKeysAgent",
+          "target_agent": "Ensemble Score",
+          "observation": "Established 52-chord voice-led harmonic progression in D harmonic_minor.",
+          "adaptation": "Broadcast smooth 4-voice chord voicings to Bassist, Vocalist, and Soloist agents."
+        },
+        {
+          "listener_agent": "BassistAgent",
+          "target_agent": "HarmonyKeysAgent",
+          "observation": "No kick drum present; tracked 52 harmonic root/bass movements.",
+          "adaptation": "Anchored low-end harmonic foundation with smooth root and fifth motion."
+        },
+        {
+          "listener_agent": "VocalistAgent",
+          "target_agent": "HarmonyKeysAgent & DrummerAgent",
+          "observation": "Listened to active chord tones and backbeat pulse across 229 melodic phrases.",
+          "adaptation": "Phrased lead melody with vowel formants and harmonic target resolution."
+        },
+        {
+          "listener_agent": "LeadSoloistAgent",
+          "target_agent": "VocalistAgent & HarmonyKeysAgent",
+          "observation": "Monitored Vocalist occupancy across 768 16th-note steps.",
+          "adaptation": "Played call-and-response counter-melody in vocal breathing gaps and ducked register/velocity during active vocal phrases."
+        },
+        {
+          "listener_agent": "ArpTextureAgent",
+          "target_agent": "HarmonyKeysAgent & DrummerAgent",
+          "observation": "Followed 52 voice-led chord voicings on subdivisions.",
+          "adaptation": "Wove rhythmic arpeggio patterns locked to the harmonic changes (gate_scale=0.78)."
+        }
+      ],
+      "conductor_summary": "Take 1 Audition Complete (Synergy 92.8/100): Solid initial groove and harmonic foundation, but I want tighter Kick-Bass pocket lock (92.0%), cleaner Vocal/Lead call-and-response separation (97.5%), and better register carving from Keys (94.9%). Applying feedback for Take 2.",
+      "conductor_feedback": [
+        {
+          "target_agent": "VocalistAgent",
+          "role": "Vocalist / Melody",
+          "issue_detected": "Detected minor-2nd harmonic rubs against active chord tones and tight phrase turnarounds (consonance 93.4%).",
+          "directive_summary": "Resolve any semitone passing rubs cleanly onto active chord tones from HarmonyKeysAgent and leave breathing space at 4-bar turnarounds.",
+          "adjustments": {
+            "resolve_chord_clashes": true,
+            "phrase_breathing_space": true,
+            "velocity_offset": 3
+          }
+        },
+        {
+          "target_agent": "HarmonyKeysAgent",
+          "role": "Keyboardist / Harmony",
+          "issue_detected": "Chord voicings occasionally cross above the lead melody or dip into the Bassist's register (balance 94.9%).",
+          "directive_summary": "Tuck top chord inversions underneath the Vocalist's active pitch and tighten low-mid spacing so the Bassist and Vocalist sit clearly in the mix.",
+          "adjustments": {
+            "duck_under_vocals": true,
+            "velocity_offset": -3
+          }
+        },
+        {
+          "target_agent": "ArpTextureAgent",
+          "role": "Arpeggiator / Texture",
+          "issue_detected": "Arpeggio note tails slightly mask the vocal/lead transients in dense sections.",
+          "directive_summary": "Shorten arpeggio gate slightly (0.88x) and tuck velocity by -4 so the texture sparkles without crowding the lead.",
+          "adjustments": {
+            "gate_scale": 0.88,
+            "velocity_offset": -4
+          }
+        }
+      ]
+    },
+    {
+      "take_number": 2,
+      "overall_synergy_score": 93.7,
+      "kick_bass_pocket_score": 92.0,
+      "vocal_lead_separation_score": 95.8,
+      "harmonic_consonance_score": 97.7,
+      "spectral_balance_score": 95.3,
+      "dynamic_contrast_score": 85.4,
+      "listening_logs": [
+        {
+          "listener_agent": "HarmonyKeysAgent",
+          "target_agent": "BassistAgent & VocalistAgent",
+          "observation": "Heard low-mid overlap below 180 Hz and vocal presence in upper register (shift=+0 st).",
+          "adaptation": "Inverted conflicting top chord tones below the lead vocal and carved low-mid space for the bass."
+        },
+        {
+          "listener_agent": "BassistAgent",
+          "target_agent": "HarmonyKeysAgent",
+          "observation": "No kick drum present; tracked 52 harmonic root/bass movements.",
+          "adaptation": "Anchored low-end harmonic foundation with smooth root and fifth motion."
+        },
+        {
+          "listener_agent": "VocalistAgent",
+          "target_agent": "HarmonyKeysAgent & DrummerAgent",
+          "observation": "Listened to active chord tones and backbeat pulse across 229 melodic phrases.",
+          "adaptation": "Phrased lead melody with vowel formants and harmonic target resolution (resolved dissonant passing tones per Conductor feedback)."
+        },
+        {
+          "listener_agent": "LeadSoloistAgent",
+          "target_agent": "VocalistAgent & HarmonyKeysAgent",
+          "observation": "Monitored Vocalist occupancy across 755 16th-note steps.",
+          "adaptation": "Played call-and-response counter-melody in vocal breathing gaps and ducked register/velocity during active vocal phrases."
+        },
+        {
+          "listener_agent": "ArpTextureAgent",
+          "target_agent": "HarmonyKeysAgent & DrummerAgent",
+          "observation": "Followed 52 voice-led chord voicings on subdivisions.",
+          "adaptation": "Wove rhythmic arpeggio patterns locked to the harmonic changes (gate_scale=0.88)."
+        }
+      ],
+      "conductor_summary": "Take 2 Master Approval (Synergy 93.7/100): The band locked in \u2014 Bassist is tight on the Drummer's kick transients (92.0%), Lead Soloist breathes in call-and-response around the Vocalist (95.8%), and Keys carved a clean pocket in the mids (95.3%). Approved for final master.",
+      "conductor_feedback": []
+    }
+  ]
+}

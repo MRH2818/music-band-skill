@@ -1,0 +1,72 @@
+{
+  "title": "String Quartet in C Minor",
+  "key": "C harmonic_minor",
+  "bpm": 112.0,
+  "duration_sec": 122.2,
+  "total_notes": 1471,
+  "pitched_notes": 1471,
+  "drum_hits": 0,
+  "tracks": [
+    "cello",
+    "viola",
+    "violin1",
+    "violin2"
+  ],
+  "peak_dbfs": -0.8,
+  "rms_dbfs": -12.42,
+  "crest_factor_db": 11.62,
+  "stereo_correlation": 0.088,
+  "scale_adherence_ratio": 0.946,
+  "is_clipping": false,
+  "has_nan_or_inf": false,
+  "status": "PASS",
+  "rehearsal_summary": {
+    "num_takes": 2,
+    "initial_synergy_score": 93.5,
+    "final_synergy_score": 94.8,
+    "synergy_improvement": 1.3,
+    "band_roster": [
+      {
+        "agent": "HarmonyKeysAgent",
+        "role": "Keyboardist (viola: strings)",
+        "track": "viola",
+        "instrument": "strings"
+      },
+      {
+        "agent": "BassistAgent",
+        "role": "Bassist (cello: upright_bass)",
+        "track": "cello",
+        "instrument": "upright_bass"
+      },
+      {
+        "agent": "VocalistAgent",
+        "role": "Vocal/Melody Lead (violin1: strings)",
+        "track": "violin1",
+        "instrument": "strings"
+      },
+      {
+        "agent": "LeadSoloistAgent",
+        "role": "Lead Soloist (viola: strings)",
+        "track": "viola",
+        "instrument": "strings"
+      },
+      {
+        "agent": "ArpTextureAgent",
+        "role": "Arp/Texture (violin2: strings)",
+        "track": "violin2",
+        "instrument": "strings"
+      }
+    ]
+  },
+  "files": {
+    "wav": "C:\\Users\\codr9\\dev\\music-skill\\examples\\02_classical_quartet_c_minor\\02_classical_quartet_c_minor.wav",
+    "mp3": "C:\\Users\\codr9\\dev\\music-skill\\examples\\02_classical_quartet_c_minor\\02_classical_quartet_c_minor.mp3",
+    "midi": "C:\\Users\\codr9\\dev\\music-skill\\examples\\02_classical_quartet_c_minor\\02_classical_quartet_c_minor.mid",
+    "abc": "C:\\Users\\codr9\\dev\\music-skill\\examples\\02_classical_quartet_c_minor\\02_classical_quartet_c_minor.abc",
+    "musicxml": "C:\\Users\\codr9\\dev\\music-skill\\examples\\02_classical_quartet_c_minor\\02_classical_quartet_c_minor.musicxml",
+    "score_json": "C:\\Users\\codr9\\dev\\music-skill\\examples\\02_classical_quartet_c_minor\\02_classical_quartet_c_minor_score.json",
+    "rehearsal_json": "C:\\Users\\codr9\\dev\\music-skill\\examples\\02_classical_quartet_c_minor\\02_classical_quartet_c_minor_rehearsal.json",
+    "analysis_png": "C:\\Users\\codr9\\dev\\music-skill\\examples\\02_classical_quartet_c_minor\\02_classical_quartet_c_minor_analysis.png",
+    "qa_json": "C:\\Users\\codr9\\dev\\music-skill\\examples\\02_classical_quartet_c_minor\\02_classical_quartet_c_minor_qa_report.json"
+  }
+}

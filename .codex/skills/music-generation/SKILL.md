@@ -2,7 +2,7 @@
 name: music-generation
 description: >-
   Composes, rehearses, synthesizes, mixes, and exports complete multi-track
-  12-TET music using a Multi-Agent Band & Conductor architecture. Separate
+  music using a Multi-Agent Band & Conductor architecture. Separate
   band member agents (Keyboardist, Drummer, Bassist, Lead Vocalist, Lead
   Soloist, Arpeggiator) listen to each other's rendered audio stems and note
   timelines, while a Conductor Agent auditions each rehearsal take and gives
@@ -15,6 +15,8 @@ description: >-
 # Multi-Agent Band & Conductor Music Generation Skill (`music-generation`)
 
 This skill turns musical prompts or declarative JSON score specifications into full multi-track 12-TET compositions arranged, rehearsed, and mixed by an ensemble of interacting band agents under the direction of a Conductor Agent.
+
+Before Take 1, the Conductor Agent (`ConductorAgent`) assesses the initial task/genre and crafts a `ConductorInitialPlan` covering the key chord progression, song flow & format (e.g., `Intro / Verse / Pre-Chorus / Chorus / Bridge`, fugue/sonata form, or through-composed), section repetition/vocal recurrence rules (e.g., Choruses repeating the core vocal hook with subtle variation, Pre-Choruses recurring consistently, Bridges contrasting), and stylistic directives (e.g., staying in strict counterpoint).
 
 ## Core Commands (Run from Repository Root)
 

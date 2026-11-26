@@ -1,0 +1,19 @@
+X:1
+T:Fugue in D Minor
+M:4/4
+L:1/16
+Q:1/4=104
+K:Dm
+"Dm"d4 a4 a4 a4 | "Dm"g2 f2 e2 f2 g4 e4 | "Gm"f2 g2 a4 d4 ^c'4 | "A7"^c'6 ^c'2 ^c'7 z |
+"Am"e2 g2 a4 e2 e2 d4 | "Dm"^c'4 a4 a2 a2 g4 | "E7"e4 ^g4 g2 e2 e4 | "Am"d6 e2 e7 z |
+"Dm"d4 a4 a4 a4 | "Gm"g2 f2 e2 f2 g4 e4 | "C7"e2 g2 a4 d4 c'4 | "F"d'6 c'2 d'7 z |
+"Bb"z z z z z z z z z z z z z z z z | "Edim"z z z z z z z z z z z z z z z z | "A7"z z z z z z z z z z z z z z z z | "Dm"z z z z z z z z z z z z z z z z |
+"Dm"a2 a2 a2 g2 f4 d4 | "Gm"g2 a2 g2 f2 e4 ^c'4 | "C7"g2 a2 g2 e2 e4 d4 | "Fmaj7"f2 g2 f2 e2 d4 a3 z |
+"Bb"^c'2 d'2 ^c'2 ^a2 a4 f4 | "Edim"^a2 ^c'2 ^a2 a2 g4 e'4 | "A7"e4 ^c'4 ^c'4 ^c'4 | "Dm"a2 a2 g2 a2 a4 g3 z |
+"Gm"a2 ^a2 ^c'4 f4 e'4 | "C7"e'6 e'2 e'8 | "F"a2 a2 a2 g2 f4 d4 | "A7"g2 a2 g2 e2 e4 ^c'3 z |
+"Gm"g4 d'4 e'4 d'4 | "Cm"c'2 ^a2 a2 ^a2 c'4 a4 | "D7"a2 d'2 d'4 ^f4 f'4 | "Gm"g'6 f'2 g'7 z |
+"Am"a4 e'4 e'4 e'4 | "Dm"d'2 ^c'2 a2 ^c'2 d'4 a4 | "G7"^c'2 d'2 e'4 a4 g'4 | "C"a'6 g'2 a'7 z |
+"Bb"d4 a4 ^a4 a4 | "Gm"g2 f2 e2 f2 g4 e4 | "A7"e2 g2 a4 ^c4 ^c'4 | "Dm"d'6 ^c'2 d'7 z |
+"Dm"d4 a4 a4 a4 | "Bb"g2 f2 e2 f2 g4 e4 | "Gm"f2 g2 a4 d4 ^c'4 | "A7"^c'6 ^c'2 ^c'7 z |
+"Dm"d'2 e'2 d'2 ^c'2 a4 g4 | "Gm"^c'2 d'2 ^c'2 ^a2 a4 f'4 | "Edim"^c'2 d'2 ^c'2 ^a2 a4 e4 | "A7"a2 ^c'2 a2 a2 g4 e'3 z |
+"A7"^c'4 ^c'4 a4 a4 | "A7"g4 a4 a4 ^c'4 | "Dm"d'8 ^c'4 d'4 | "D"a14 z z |

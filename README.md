@@ -1,6 +1,6 @@
-# Multi-Agent Band & Conductor 12-TET Music Generation Skill
+# Multi-Agent Band & Conductor Music Generation Skill
 
-A complete multi-agent 12-TET music composition, rehearsal, synthesis, and mastering studio packaged in the universal `SKILL.md` and subagent formats for **Claude Code**, **OpenAI Codex**, and **Gemini / Google Antigravity**.
+A complete multi-agent music composition, rehearsal, synthesis, and mastering studio packaged in the universal `SKILL.md` and subagent formats for **Claude Code**, **OpenAI Codex**, and **Gemini / Google Antigravity**.
 
 ---
 

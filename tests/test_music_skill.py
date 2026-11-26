@@ -147,6 +147,15 @@ def test_multi_agent_band_and_conductor_rehearsal() -> None:
 
     assert len(notes) > 100
     assert len(chords) >= 8
+    assert "initial_plan" in rehearsal
+    ip = rehearsal["initial_plan"]
+    assert ip["style_assessment"]
+    assert ip["song_format"]
+    assert ip["section_repetition_plan"]
+    assert len(ip["key_chord_progression"]) >= 1
+    assert len(ip["song_flow"]) >= 1
+    assert len(ip["style_directives"]) >= 1
+
     assert rehearsal["num_takes"] == 2
     assert len(rehearsal["band_roster"]) >= 4
     assert len(rehearsal["takes"]) == 2
@@ -199,11 +208,15 @@ def test_cross_platform_claude_codex_gemini_formats() -> None:
 
 
 def test_exporters_and_rendered_portfolio_examples(tmp_path: Path) -> None:
+    from build_examples import get_portfolio_scores
+
     examples_dir = WORKSPACE_ROOT / "examples"
     assert (examples_dir / "index.html").exists(), "Interactive Studio HTML showcase must exist"
 
-    builtins = get_builtin_specs()
-    for slug in builtins:
+    scores = get_portfolio_scores()
+    assert len(scores) == 3
+    for spec in scores:
+        slug = spec["slug"]
         proj_dir = examples_dir / slug
         assert (proj_dir / f"{slug}.wav").exists()
         assert (proj_dir / f"{slug}.mid").exists()
@@ -215,6 +228,12 @@ def test_exporters_and_rendered_portfolio_examples(tmp_path: Path) -> None:
         assert qa_path.exists()
         qa = json.loads(qa_path.read_text(encoding="utf-8"))
         assert qa["status"] == "PASS"
+        assert 115.0 <= qa["duration_sec"] <= 130.0
         assert not qa["is_clipping"]
         assert not qa["has_nan_or_inf"]
         assert "rehearsal_summary" in qa
+        reh = json.loads((proj_dir / f"{slug}_rehearsal.json").read_text(encoding="utf-8"))
+        assert "initial_plan" in reh
+        assert reh["initial_plan"]["song_format"]
+        assert reh["initial_plan"]["section_repetition_plan"]
+        assert len(reh["initial_plan"]["style_directives"]) >= 1

@@ -1,0 +1,20 @@
+X:1
+T:String Quartet in C Minor
+M:4/4
+L:1/16
+Q:1/4=112
+K:Cm
+"Cm"G15 z | "G7"G, z G,2 B,2 f2 G, z D z B,,2 D z | "Cm"G15 z | "Ab"C15 z |
+"Fm"C15 z | "G7"d6 D2 G,2 D,2 B,,2 B,,,2 | "Cm"C,15 z | "G7"F15 z |
+"Cm"C, z ^D z C z G,2 g4 C z ^D z | "Fm"F,,2 F z ^G,2 f2 F,2 C,2 C z F z | "Bb7"D15 z | "Eb"^D,15 z |
+"Ab"C15 z | "Ddim"F15 z | "G7"G, z F z d4 G,2 F z B,,2 B,,,2 | "Cm"^D15 z |
+"Eb"^A15 z | "Bb7"D15 z | "Eb"^D,,16 | "Ab"^G, z ^D z C z ^D z ^G, z ^D z C z ^D z |
+"Fm"C15 z | "Bb7"^A,,,16 | "Eb"g6 f2 ^D, z ^D z d4 | "G7"G,,16 |
+"Eb"^D15 z | "Cm"G15 z | "Fm"F,15 z | "Bb7"^A,,,16 |
+"Eb"^D, z ^D z ^A, z ^D z G8 | "Ab"^D15 z | "G7"g6 g2 f4 D z F z | "Cm"C z G z ^D z G z C z G z ^D z G z |
+"Fm"F, C F ^G c f ^g f F,2 F C c'4 | "Bb7"^A,15 D | "Eb"g2 ^a2 d'4 ^A G ^D ^A, G,,2 G,,2 | "Ab"C15 ^G |
+"Ddim"D,,2 ^G2 F,2 f d c'4 b4 | "G7"F15 B, | "Cm"C,,2 C,2 c ^d g ^d g4 ^D,,2 ^D G | "C7"E15 ^A, |
+"Fm"F,,2 F ^G ^G,2 ^g f c ^G F C F, C F ^G | "Ddim"D15 ^G | "G7"D15 D | "Cm"G15 c |
+"Cm"C15 ^D | "G7"D15 D | "Cm"^D15 ^D | "Ab"^G,,2 ^G,2 C2 ^D2 g7 ^D |
+"Fm"C15 F | "Ddim"F15 F | "G7"D15 F | "Cm"C,,2 C,2 C G ^D G C,2 ^D G ^D,,2 ^D G |
+"Ab"c15 ^G | "Fm"d4 ^G,2 F ^G f4 b4 | "G7"b8 g4 G, F D F | "Cm"C G ^D G C G G,2 C,2 G,,2 C G G,,2 |

@@ -87,6 +87,19 @@ class ConductorFeedback:
 
 
 @dataclass
+class ConductorInitialPlan:
+    """Initial musical assessment and structural blueprint crafted by ConductorAgent before Take 1."""
+    style_assessment: str
+    key_and_scale: str
+    bpm: float
+    song_format: str
+    section_repetition_plan: str
+    key_chord_progression: List[Dict[str, Any]]
+    song_flow: List[Dict[str, Any]]
+    style_directives: List[ConductorFeedback]
+
+
+@dataclass
 class TakeEvaluation:
     """Quantitative and qualitative summary of a single band rehearsal take."""
     take_number: int
@@ -815,10 +828,225 @@ class ArpTextureAgent(BandMemberAgent):
 
 class ConductorAgent:
     """
-    Listens to all band agents' individual audio stems and symbolic parts,
-    computes multi-agent synergy diagnostics, and issues targeted feedback
-    to each band member for the next rehearsal take.
+    Assesses the initial composition brief to craft a musical blueprint (style, key chord
+    progression, song format & flow, and initial stylistic directives), then listens to all
+    band agents' individual audio stems and symbolic parts, computes multi-agent synergy
+    diagnostics, and issues targeted feedback for the next rehearsal take.
     """
+
+    def craft_initial_plan(
+        self,
+        spec: Dict[str, Any],
+        agents: List[BandMemberAgent],
+    ) -> ConductorInitialPlan:
+        """Assess the task/style and craft an initial structural & stylistic plan before Take 1."""
+        title = spec.get("title", "Untitled")
+        genre = spec.get("genre", "General")
+        key_root = spec.get("key", "C")
+        scale_name = spec.get("scale", "minor")
+        bpm = float(spec.get("bpm", 120.0))
+        sections = spec.get("sections", [])
+        agent_by_name = {a.name: a for a in agents}
+
+        genre_l = f"{genre} {title}".lower()
+        sec_names = [s.get("name", f"Section {i + 1}") for i, s in enumerate(sections)]
+        flow_str = " -> ".join(sec_names) if sec_names else "Single Continuous Section"
+
+        directives: List[ConductorFeedback] = []
+
+        if any(w in genre_l for w in ("baroque", "fugue", "chaconne", "counterpoint")):
+            style_assessment = (
+                f"Baroque polyphonic idiom detected ('{genre}'): prioritize strict voice independence, "
+                f"imitative counterpoint, clear harmonic rhythm, and crisp continuo articulation."
+            )
+            song_format = f"Baroque Polyphonic / Fugue Form (no pop verse/chorus/bridge): {flow_str}"
+            section_repetition_plan = (
+                "Thematic recurrence via fugue subject & real answer across voices (exposition, middle entry, "
+                "stretto) with contrasting sequential episodes."
+            )
+            if "HarmonyKeysAgent" in agent_by_name:
+                directives.append(
+                    ConductorFeedback(
+                        target_agent="HarmonyKeysAgent",
+                        role=agent_by_name["HarmonyKeysAgent"].role,
+                        issue_detected="Pre-rehearsal stylistic brief (Baroque counterpoint).",
+                        directive_summary="Stay in strict counterpoint: preserve voice independence, avoid parallel 5ths/8ves, and keep inner harmony transparent beneath the fugue subject.",
+                        adjustments={"duck_under_vocals": True},
+                    )
+                )
+            if "LeadSoloistAgent" in agent_by_name:
+                directives.append(
+                    ConductorFeedback(
+                        target_agent="LeadSoloistAgent",
+                        role=agent_by_name["LeadSoloistAgent"].role,
+                        issue_detected="Pre-rehearsal stylistic brief (Baroque imitative voices).",
+                        directive_summary="Stay in counterpoint with the primary voice: articulate the real answer, countersubject, and stretto entries clearly without masking the soprano subject.",
+                        adjustments={"strict_call_and_response": True},
+                    )
+                )
+            if "ArpTextureAgent" in agent_by_name:
+                directives.append(
+                    ConductorFeedback(
+                        target_agent="ArpTextureAgent",
+                        role=agent_by_name["ArpTextureAgent"].role,
+                        issue_detected="Pre-rehearsal stylistic brief (Harpsichord clarity).",
+                        directive_summary="Articulate crisp Baroque harpsichord subdivisions with slightly detached gate so contrapuntal lines stay transparent.",
+                        adjustments={"gate_scale": 0.78},
+                    )
+                )
+        elif any(w in genre_l for w in ("classical", "quartet", "sonata", "mozart", "haydn", "beethoven")):
+            style_assessment = (
+                f"Classical chamber idiom detected ('{genre}'): prioritize balanced 4-part string dialogue, "
+                f"transparent Alberti/broken-chord accompaniment, and clear thematic contrast across sections."
+            )
+            song_format = f"Classical Sonata-Allegro Form (no pop chorus/bridge): {flow_str}"
+            section_repetition_plan = (
+                "Sonata-allegro recurrence: Primary Theme returns in the Recapitulation with heightened dynamics; "
+                "Secondary Theme provides lyrical contrast."
+            )
+            if "HarmonyKeysAgent" in agent_by_name:
+                directives.append(
+                    ConductorFeedback(
+                        target_agent="HarmonyKeysAgent",
+                        role=agent_by_name["HarmonyKeysAgent"].role,
+                        issue_detected="Pre-rehearsal stylistic brief (Classical chamber balance).",
+                        directive_summary="Maintain clean Classical voice-leading and transparent inner-voice spacing so Violin I and Cello frame the texture.",
+                        adjustments={"duck_under_vocals": True},
+                    )
+                )
+            if "LeadSoloistAgent" in agent_by_name:
+                directives.append(
+                    ConductorFeedback(
+                        target_agent="LeadSoloistAgent",
+                        role=agent_by_name["LeadSoloistAgent"].role,
+                        issue_detected="Pre-rehearsal stylistic brief (String quartet dialogue).",
+                        directive_summary="Converse in Classical chamber counterpoint: answer Violin I motifs in phrase rests and blend in thirds/sixths during tuttis.",
+                        adjustments={"strict_call_and_response": True},
+                    )
+                )
+            if "ArpTextureAgent" in agent_by_name:
+                directives.append(
+                    ConductorFeedback(
+                        target_agent="ArpTextureAgent",
+                        role=agent_by_name["ArpTextureAgent"].role,
+                        issue_detected="Pre-rehearsal stylistic brief (Alberti accompaniment).",
+                        directive_summary="Keep Violin II Alberti/broken-chord accompaniment light and articulated beneath the cantabile Violin I melody.",
+                        adjustments={"gate_scale": 0.76, "velocity_offset": -4},
+                    )
+                )
+        elif any(w in genre_l for w in ("romantic", "tchaikovsky", "elegy", "orchestral", "symphony", "waltz")):
+            style_assessment = (
+                f"Romantic orchestral idiom detected ('{genre}'): prioritize sweeping cantabile string phrasing, "
+                f"expressive dynamic swells between lamentoso and grandioso peaks, and lush harmonic color."
+            )
+            song_format = f"Romantic Through-Composed Tone Poem / Elegy (no pop verse/chorus): {flow_str}"
+            section_repetition_plan = (
+                "Cyclic thematic recurrence: Main cantabile theme returns with fuller orchestration and dynamic "
+                "swells in the Climax and Finale, contrasted by the Tempestoso development."
+            )
+            if "VocalistAgent" in agent_by_name:
+                directives.append(
+                    ConductorFeedback(
+                        target_agent="VocalistAgent",
+                        role=agent_by_name["VocalistAgent"].role,
+                        issue_detected="Pre-rehearsal stylistic brief (Romantic cantabile phrasing).",
+                        directive_summary="Shape long sweeping cantabile phrases with expressive breathing at 4-bar cadences and strong dynamic lift into the climax.",
+                        adjustments={"phrase_breathing_space": True},
+                    )
+                )
+            if "LeadSoloistAgent" in agent_by_name:
+                directives.append(
+                    ConductorFeedback(
+                        target_agent="LeadSoloistAgent",
+                        role=agent_by_name["LeadSoloistAgent"].role,
+                        issue_detected="Pre-rehearsal stylistic brief (Orchestral color & counter-melody).",
+                        directive_summary="Weave delicate celesta/counter-melody shimmers in vocal/string breathing spaces without competing with the main cantabile theme.",
+                        adjustments={"strict_call_and_response": True},
+                    )
+                )
+            if "HarmonyKeysAgent" in agent_by_name:
+                directives.append(
+                    ConductorFeedback(
+                        target_agent="HarmonyKeysAgent",
+                        role=agent_by_name["HarmonyKeysAgent"].role,
+                        issue_detected="Pre-rehearsal stylistic brief (Romantic orchestral harmony).",
+                        directive_summary="Sustain rich, warm Romantic string voicings with clear dynamic contrast between intimate and grandioso sections.",
+                        adjustments={"duck_under_vocals": True},
+                    )
+                )
+        else:
+            style_assessment = (
+                f"Contemporary / groove-based idiom detected ('{genre}'): prioritize tight rhythmic pocket, "
+                f"clear section lift across song-form transitions, and clean call-and-response separation."
+            )
+            song_format = f"Song Form ({flow_str})"
+            section_repetition_plan = (
+                "Song-form recurrence: Choruses repeat the core vocal hook closely (with subtle rhythmic/dynamic "
+                "variation on the final Chorus), Pre-Choruses recur as a consistent lift, and the Bridge introduces "
+                "contrasting harmony/melody before the final Chorus."
+            )
+            if "VocalistAgent" in agent_by_name:
+                directives.append(
+                    ConductorFeedback(
+                        target_agent="VocalistAgent",
+                        role=agent_by_name["VocalistAgent"].role,
+                        issue_detected="Pre-rehearsal stylistic brief (Song-form vocal recurrence).",
+                        directive_summary="Repeat the core Chorus vocal hook closely across Choruses (adding subtle dynamic/ornamental lift on the final Chorus), keep Pre-Choruses consistent, and contrast the Bridge.",
+                        adjustments={"phrase_breathing_space": True},
+                    )
+                )
+            if "BassistAgent" in agent_by_name:
+                directives.append(
+                    ConductorFeedback(
+                        target_agent="BassistAgent",
+                        role=agent_by_name["BassistAgent"].role,
+                        issue_detected="Pre-rehearsal stylistic brief (Rhythmic pocket).",
+                        directive_summary="Lock bass attacks tightly to the Drummer's kick transients and anchor chord roots on downbeats.",
+                        adjustments={"pocket_lock_strength": 0.95},
+                    )
+                )
+            if "LeadSoloistAgent" in agent_by_name:
+                directives.append(
+                    ConductorFeedback(
+                        target_agent="LeadSoloistAgent",
+                        role=agent_by_name["LeadSoloistAgent"].role,
+                        issue_detected="Pre-rehearsal stylistic brief (Call-and-response).",
+                        directive_summary="Leave space for the lead melody and step forward with counter-melody fills in phrase turnarounds.",
+                        adjustments={"strict_call_and_response": True},
+                    )
+                )
+
+        key_chord_progression: List[Dict[str, Any]] = []
+        song_flow: List[Dict[str, Any]] = []
+        for idx, sec in enumerate(sections):
+            s_name = sec.get("name", f"Section {idx + 1}")
+            chords_syms = sec.get("chords", [])
+            bpc = sec.get("beats_per_chord", 4.0)
+            if isinstance(bpc, list):
+                total_sec_beats = float(sum(bpc))
+            else:
+                total_sec_beats = float(bpc) * len(chords_syms)
+            key_chord_progression.append({
+                "section": s_name,
+                "chords": chords_syms,
+            })
+            song_flow.append({
+                "order": idx + 1,
+                "section": s_name,
+                "bars": round(total_sec_beats / 4.0, 1),
+                "beats": total_sec_beats,
+            })
+
+        return ConductorInitialPlan(
+            style_assessment=style_assessment,
+            key_and_scale=f"{key_root} {scale_name}",
+            bpm=bpm,
+            song_format=song_format,
+            section_repetition_plan=section_repetition_plan,
+            key_chord_progression=key_chord_progression,
+            song_flow=song_flow,
+            style_directives=directives,
+        )
 
     def evaluate_and_give_feedback(
         self,
@@ -1114,6 +1342,13 @@ def run_band_rehearsal(
     agents = instantiate_band_for_spec(spec)
     conductor = ConductorAgent()
 
+    # Phase 0: Conductor assesses the initial task and crafts the musical plan & style directives
+    initial_plan = conductor.craft_initial_plan(spec, agents)
+    agent_map = {a.name: a for a in agents}
+    for fb in initial_plan.style_directives:
+        if fb.target_agent in agent_map:
+            agent_map[fb.target_agent].receive_conductor_feedback(fb)
+
     takes_history: List[Dict[str, Any]] = []
     final_notes: List[NoteEvent] = []
 
@@ -1162,7 +1397,8 @@ def run_band_rehearsal(
             {"agent": a.name, "role": a.role, "track": a.track_name, "instrument": a.instrument}
             for a in agents
         ],
-        "conductor": "ConductorAgent (Full-Mix & Multi-Stem Audition)",
+        "conductor": "ConductorAgent (Initial Planner & Multi-Stem Audition)",
+        "initial_plan": asdict(initial_plan),
         "num_takes": num_takes,
         "initial_synergy_score": takes_history[0]["overall_synergy_score"] if takes_history else 0.0,
         "final_synergy_score": takes_history[-1]["overall_synergy_score"] if takes_history else 0.0,

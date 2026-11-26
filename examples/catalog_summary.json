@@ -1,336 +1,32 @@
 [
   {
-    "title": "Neon Horizon",
-    "key": "D natural_minor",
-    "bpm": 116.0,
-    "duration_sec": 43.56,
-    "total_notes": 1176,
-    "pitched_notes": 737,
-    "drum_hits": 439,
-    "tracks": [
-      "arp",
-      "bass",
-      "bell",
-      "drums",
-      "lead",
-      "pad"
-    ],
-    "peak_dbfs": -0.8,
-    "rms_dbfs": -14.34,
-    "crest_factor_db": 13.54,
-    "stereo_correlation": 0.621,
-    "scale_adherence_ratio": 0.986,
-    "is_clipping": false,
-    "has_nan_or_inf": false,
-    "status": "PASS",
-    "rehearsal_summary": {
-      "num_takes": 2,
-      "initial_synergy_score": 89.1,
-      "final_synergy_score": 98.1,
-      "synergy_improvement": 9.0,
-      "band_roster": [
-        {
-          "agent": "HarmonyKeysAgent",
-          "role": "Keyboardist (pad: analog_pad)",
-          "track": "pad",
-          "instrument": "analog_pad"
-        },
-        {
-          "agent": "DrummerAgent",
-          "role": "Drummer (drums)",
-          "track": "drums",
-          "instrument": "drums"
-        },
-        {
-          "agent": "BassistAgent",
-          "role": "Bassist (bass: synth_bass)",
-          "track": "bass",
-          "instrument": "synth_bass"
-        },
-        {
-          "agent": "VocalistAgent",
-          "role": "Vocal/Melody Lead (lead: lead_synth)",
-          "track": "lead",
-          "instrument": "lead_synth"
-        },
-        {
-          "agent": "LeadSoloistAgent",
-          "role": "Lead Soloist (bell: bell)",
-          "track": "bell",
-          "instrument": "bell"
-        },
-        {
-          "agent": "ArpTextureAgent",
-          "role": "Arp/Texture (arp: polysynth)",
-          "track": "arp",
-          "instrument": "polysynth"
-        }
-      ]
-    },
-    "files": {
-      "wav": "C:\\Users\\codr9\\dev\\music-skill\\examples\\01_neon_horizon_synthwave\\01_neon_horizon_synthwave.wav",
-      "mp3": "C:\\Users\\codr9\\dev\\music-skill\\examples\\01_neon_horizon_synthwave\\01_neon_horizon_synthwave.mp3",
-      "midi": "C:\\Users\\codr9\\dev\\music-skill\\examples\\01_neon_horizon_synthwave\\01_neon_horizon_synthwave.mid",
-      "abc": "C:\\Users\\codr9\\dev\\music-skill\\examples\\01_neon_horizon_synthwave\\01_neon_horizon_synthwave.abc",
-      "musicxml": "C:\\Users\\codr9\\dev\\music-skill\\examples\\01_neon_horizon_synthwave\\01_neon_horizon_synthwave.musicxml",
-      "score_json": "C:\\Users\\codr9\\dev\\music-skill\\examples\\01_neon_horizon_synthwave\\01_neon_horizon_synthwave_score.json",
-      "rehearsal_json": "C:\\Users\\codr9\\dev\\music-skill\\examples\\01_neon_horizon_synthwave\\01_neon_horizon_synthwave_rehearsal.json",
-      "analysis_png": "C:\\Users\\codr9\\dev\\music-skill\\examples\\01_neon_horizon_synthwave\\01_neon_horizon_synthwave_analysis.png",
-      "qa_json": "C:\\Users\\codr9\\dev\\music-skill\\examples\\01_neon_horizon_synthwave\\01_neon_horizon_synthwave_qa_report.json"
-    }
-  },
-  {
-    "title": "Rain on 4th Street",
-    "key": "F major",
-    "bpm": 84.0,
-    "duration_sec": 36.48,
-    "total_notes": 418,
-    "pitched_notes": 240,
-    "drum_hits": 178,
-    "tracks": [
-      "bass",
-      "drums",
-      "guitar",
-      "rhodes",
-      "vocals"
-    ],
-    "peak_dbfs": -0.8,
-    "rms_dbfs": -13.67,
-    "crest_factor_db": 12.87,
-    "stereo_correlation": 0.78,
-    "scale_adherence_ratio": 0.9,
-    "is_clipping": false,
-    "has_nan_or_inf": false,
-    "status": "PASS",
-    "rehearsal_summary": {
-      "num_takes": 2,
-      "initial_synergy_score": 84.1,
-      "final_synergy_score": 95.7,
-      "synergy_improvement": 11.6,
-      "band_roster": [
-        {
-          "agent": "HarmonyKeysAgent",
-          "role": "Keyboardist (rhodes: epiano)",
-          "track": "rhodes",
-          "instrument": "epiano"
-        },
-        {
-          "agent": "DrummerAgent",
-          "role": "Drummer (drums)",
-          "track": "drums",
-          "instrument": "drums"
-        },
-        {
-          "agent": "BassistAgent",
-          "role": "Bassist (bass: upright_bass)",
-          "track": "bass",
-          "instrument": "upright_bass"
-        },
-        {
-          "agent": "VocalistAgent",
-          "role": "Lead Vocalist (vocals: vocal_lead)",
-          "track": "vocals",
-          "instrument": "vocal_lead"
-        },
-        {
-          "agent": "LeadSoloistAgent",
-          "role": "Lead Soloist (guitar: pluck_guitar)",
-          "track": "guitar",
-          "instrument": "pluck_guitar"
-        }
-      ]
-    },
-    "files": {
-      "wav": "C:\\Users\\codr9\\dev\\music-skill\\examples\\02_rain_on_4th_lofi_jazz\\02_rain_on_4th_lofi_jazz.wav",
-      "mp3": "C:\\Users\\codr9\\dev\\music-skill\\examples\\02_rain_on_4th_lofi_jazz\\02_rain_on_4th_lofi_jazz.mp3",
-      "midi": "C:\\Users\\codr9\\dev\\music-skill\\examples\\02_rain_on_4th_lofi_jazz\\02_rain_on_4th_lofi_jazz.mid",
-      "abc": "C:\\Users\\codr9\\dev\\music-skill\\examples\\02_rain_on_4th_lofi_jazz\\02_rain_on_4th_lofi_jazz.abc",
-      "musicxml": "C:\\Users\\codr9\\dev\\music-skill\\examples\\02_rain_on_4th_lofi_jazz\\02_rain_on_4th_lofi_jazz.musicxml",
-      "score_json": "C:\\Users\\codr9\\dev\\music-skill\\examples\\02_rain_on_4th_lofi_jazz\\02_rain_on_4th_lofi_jazz_score.json",
-      "rehearsal_json": "C:\\Users\\codr9\\dev\\music-skill\\examples\\02_rain_on_4th_lofi_jazz\\02_rain_on_4th_lofi_jazz_rehearsal.json",
-      "analysis_png": "C:\\Users\\codr9\\dev\\music-skill\\examples\\02_rain_on_4th_lofi_jazz\\02_rain_on_4th_lofi_jazz_analysis.png",
-      "qa_json": "C:\\Users\\codr9\\dev\\music-skill\\examples\\02_rain_on_4th_lofi_jazz\\02_rain_on_4th_lofi_jazz_qa_report.json"
-    }
-  },
-  {
-    "title": "Starlight Overture",
-    "key": "C lydian",
-    "bpm": 92.0,
-    "duration_sec": 33.46,
-    "total_notes": 260,
-    "pitched_notes": 260,
+    "title": "Fugue in D Minor",
+    "key": "D harmonic_minor",
+    "bpm": 104.0,
+    "duration_sec": 122.2,
+    "total_notes": 1876,
+    "pitched_notes": 1876,
     "drum_hits": 0,
     "tracks": [
-      "bass",
-      "choir",
-      "harp",
-      "piano",
-      "strings"
-    ],
-    "peak_dbfs": -0.8,
-    "rms_dbfs": -11.74,
-    "crest_factor_db": 10.94,
-    "stereo_correlation": 0.306,
-    "scale_adherence_ratio": 1.0,
-    "is_clipping": false,
-    "has_nan_or_inf": false,
-    "status": "PASS",
-    "rehearsal_summary": {
-      "num_takes": 2,
-      "initial_synergy_score": 85.5,
-      "final_synergy_score": 94.2,
-      "synergy_improvement": 8.7,
-      "band_roster": [
-        {
-          "agent": "HarmonyKeysAgent",
-          "role": "Keyboardist (strings: strings)",
-          "track": "strings",
-          "instrument": "strings"
-        },
-        {
-          "agent": "BassistAgent",
-          "role": "Bassist (bass: sub_bass)",
-          "track": "bass",
-          "instrument": "sub_bass"
-        },
-        {
-          "agent": "VocalistAgent",
-          "role": "Vocal/Melody Lead (piano: piano)",
-          "track": "piano",
-          "instrument": "piano"
-        },
-        {
-          "agent": "LeadSoloistAgent",
-          "role": "Lead Soloist (choir: vocal_choir)",
-          "track": "choir",
-          "instrument": "vocal_choir"
-        },
-        {
-          "agent": "ArpTextureAgent",
-          "role": "Arp/Texture (harp: pluck_guitar)",
-          "track": "harp",
-          "instrument": "pluck_guitar"
-        }
-      ]
-    },
-    "files": {
-      "wav": "C:\\Users\\codr9\\dev\\music-skill\\examples\\03_starlight_overture_cinematic\\03_starlight_overture_cinematic.wav",
-      "mp3": "C:\\Users\\codr9\\dev\\music-skill\\examples\\03_starlight_overture_cinematic\\03_starlight_overture_cinematic.mp3",
-      "midi": "C:\\Users\\codr9\\dev\\music-skill\\examples\\03_starlight_overture_cinematic\\03_starlight_overture_cinematic.mid",
-      "abc": "C:\\Users\\codr9\\dev\\music-skill\\examples\\03_starlight_overture_cinematic\\03_starlight_overture_cinematic.abc",
-      "musicxml": "C:\\Users\\codr9\\dev\\music-skill\\examples\\03_starlight_overture_cinematic\\03_starlight_overture_cinematic.musicxml",
-      "score_json": "C:\\Users\\codr9\\dev\\music-skill\\examples\\03_starlight_overture_cinematic\\03_starlight_overture_cinematic_score.json",
-      "rehearsal_json": "C:\\Users\\codr9\\dev\\music-skill\\examples\\03_starlight_overture_cinematic\\03_starlight_overture_cinematic_rehearsal.json",
-      "analysis_png": "C:\\Users\\codr9\\dev\\music-skill\\examples\\03_starlight_overture_cinematic\\03_starlight_overture_cinematic_analysis.png",
-      "qa_json": "C:\\Users\\codr9\\dev\\music-skill\\examples\\03_starlight_overture_cinematic\\03_starlight_overture_cinematic_qa_report.json"
-    }
-  },
-  {
-    "title": "Emerald Citadel",
-    "key": "E natural_minor",
-    "bpm": 132.0,
-    "duration_sec": 16.73,
-    "total_notes": 481,
-    "pitched_notes": 299,
-    "drum_hits": 182,
-    "tracks": [
-      "arp",
-      "bass",
-      "counter",
-      "drums",
-      "lead"
-    ],
-    "peak_dbfs": -0.8,
-    "rms_dbfs": -14.73,
-    "crest_factor_db": 13.93,
-    "stereo_correlation": 0.909,
-    "scale_adherence_ratio": 0.987,
-    "is_clipping": false,
-    "has_nan_or_inf": false,
-    "status": "PASS",
-    "rehearsal_summary": {
-      "num_takes": 2,
-      "initial_synergy_score": 97.3,
-      "final_synergy_score": 97.3,
-      "synergy_improvement": 0.0,
-      "band_roster": [
-        {
-          "agent": "HarmonyKeysAgent",
-          "role": "Keyboardist (chords: analog_pad)",
-          "track": "chords",
-          "instrument": "analog_pad"
-        },
-        {
-          "agent": "DrummerAgent",
-          "role": "Drummer (drums)",
-          "track": "drums",
-          "instrument": "drums"
-        },
-        {
-          "agent": "BassistAgent",
-          "role": "Bassist (bass: synth_bass)",
-          "track": "bass",
-          "instrument": "synth_bass"
-        },
-        {
-          "agent": "VocalistAgent",
-          "role": "Vocal/Melody Lead (lead: lead_synth)",
-          "track": "lead",
-          "instrument": "lead_synth"
-        },
-        {
-          "agent": "LeadSoloistAgent",
-          "role": "Lead Soloist (counter: polysynth)",
-          "track": "counter",
-          "instrument": "polysynth"
-        },
-        {
-          "agent": "ArpTextureAgent",
-          "role": "Arp/Texture (arp: bell)",
-          "track": "arp",
-          "instrument": "bell"
-        }
-      ]
-    },
-    "files": {
-      "wav": "C:\\Users\\codr9\\dev\\music-skill\\examples\\04_emerald_citadel_chiptune_vgm\\04_emerald_citadel_chiptune_vgm.wav",
-      "mp3": "C:\\Users\\codr9\\dev\\music-skill\\examples\\04_emerald_citadel_chiptune_vgm\\04_emerald_citadel_chiptune_vgm.mp3",
-      "midi": "C:\\Users\\codr9\\dev\\music-skill\\examples\\04_emerald_citadel_chiptune_vgm\\04_emerald_citadel_chiptune_vgm.mid",
-      "abc": "C:\\Users\\codr9\\dev\\music-skill\\examples\\04_emerald_citadel_chiptune_vgm\\04_emerald_citadel_chiptune_vgm.abc",
-      "musicxml": "C:\\Users\\codr9\\dev\\music-skill\\examples\\04_emerald_citadel_chiptune_vgm\\04_emerald_citadel_chiptune_vgm.musicxml",
-      "score_json": "C:\\Users\\codr9\\dev\\music-skill\\examples\\04_emerald_citadel_chiptune_vgm\\04_emerald_citadel_chiptune_vgm_score.json",
-      "rehearsal_json": "C:\\Users\\codr9\\dev\\music-skill\\examples\\04_emerald_citadel_chiptune_vgm\\04_emerald_citadel_chiptune_vgm_rehearsal.json",
-      "analysis_png": "C:\\Users\\codr9\\dev\\music-skill\\examples\\04_emerald_citadel_chiptune_vgm\\04_emerald_citadel_chiptune_vgm_analysis.png",
-      "qa_json": "C:\\Users\\codr9\\dev\\music-skill\\examples\\04_emerald_citadel_chiptune_vgm\\04_emerald_citadel_chiptune_vgm_qa_report.json"
-    }
-  },
-  {
-    "title": "Chaconne in G Minor",
-    "key": "G harmonic_minor",
-    "bpm": 96.0,
-    "duration_sec": 22.16,
-    "total_notes": 252,
-    "pitched_notes": 252,
-    "drum_hits": 0,
-    "tracks": [
+      "alto",
       "continuo",
       "harpsichord",
       "soprano",
       "strings"
     ],
     "peak_dbfs": -0.8,
-    "rms_dbfs": -13.19,
-    "crest_factor_db": 12.39,
-    "stereo_correlation": 0.367,
-    "scale_adherence_ratio": 0.94,
+    "rms_dbfs": -13.42,
+    "crest_factor_db": 12.62,
+    "stereo_correlation": 0.352,
+    "scale_adherence_ratio": 0.934,
     "is_clipping": false,
     "has_nan_or_inf": false,
     "status": "PASS",
     "rehearsal_summary": {
       "num_takes": 2,
       "initial_synergy_score": 92.8,
-      "final_synergy_score": 93.8,
-      "synergy_improvement": 1.0,
+      "final_synergy_score": 93.7,
+      "synergy_improvement": 0.9,
       "band_roster": [
         {
           "agent": "HarmonyKeysAgent",
@@ -351,6 +47,12 @@
           "instrument": "piano"
         },
         {
+          "agent": "LeadSoloistAgent",
+          "role": "Lead Soloist (alto: strings)",
+          "track": "alto",
+          "instrument": "strings"
+        },
+        {
           "agent": "ArpTextureAgent",
           "role": "Arp/Texture (harpsichord: pluck_guitar)",
           "track": "harpsichord",
@@ -359,88 +61,160 @@
       ]
     },
     "files": {
-      "wav": "C:\\Users\\codr9\\dev\\music-skill\\examples\\05_baroque_chaconne_g_minor\\05_baroque_chaconne_g_minor.wav",
-      "mp3": "C:\\Users\\codr9\\dev\\music-skill\\examples\\05_baroque_chaconne_g_minor\\05_baroque_chaconne_g_minor.mp3",
-      "midi": "C:\\Users\\codr9\\dev\\music-skill\\examples\\05_baroque_chaconne_g_minor\\05_baroque_chaconne_g_minor.mid",
-      "abc": "C:\\Users\\codr9\\dev\\music-skill\\examples\\05_baroque_chaconne_g_minor\\05_baroque_chaconne_g_minor.abc",
-      "musicxml": "C:\\Users\\codr9\\dev\\music-skill\\examples\\05_baroque_chaconne_g_minor\\05_baroque_chaconne_g_minor.musicxml",
-      "score_json": "C:\\Users\\codr9\\dev\\music-skill\\examples\\05_baroque_chaconne_g_minor\\05_baroque_chaconne_g_minor_score.json",
-      "rehearsal_json": "C:\\Users\\codr9\\dev\\music-skill\\examples\\05_baroque_chaconne_g_minor\\05_baroque_chaconne_g_minor_rehearsal.json",
-      "analysis_png": "C:\\Users\\codr9\\dev\\music-skill\\examples\\05_baroque_chaconne_g_minor\\05_baroque_chaconne_g_minor_analysis.png",
-      "qa_json": "C:\\Users\\codr9\\dev\\music-skill\\examples\\05_baroque_chaconne_g_minor\\05_baroque_chaconne_g_minor_qa_report.json"
+      "wav": "C:\\Users\\codr9\\dev\\music-skill\\examples\\01_baroque_fugue_d_minor\\01_baroque_fugue_d_minor.wav",
+      "mp3": "C:\\Users\\codr9\\dev\\music-skill\\examples\\01_baroque_fugue_d_minor\\01_baroque_fugue_d_minor.mp3",
+      "midi": "C:\\Users\\codr9\\dev\\music-skill\\examples\\01_baroque_fugue_d_minor\\01_baroque_fugue_d_minor.mid",
+      "abc": "C:\\Users\\codr9\\dev\\music-skill\\examples\\01_baroque_fugue_d_minor\\01_baroque_fugue_d_minor.abc",
+      "musicxml": "C:\\Users\\codr9\\dev\\music-skill\\examples\\01_baroque_fugue_d_minor\\01_baroque_fugue_d_minor.musicxml",
+      "score_json": "C:\\Users\\codr9\\dev\\music-skill\\examples\\01_baroque_fugue_d_minor\\01_baroque_fugue_d_minor_score.json",
+      "rehearsal_json": "C:\\Users\\codr9\\dev\\music-skill\\examples\\01_baroque_fugue_d_minor\\01_baroque_fugue_d_minor_rehearsal.json",
+      "analysis_png": "C:\\Users\\codr9\\dev\\music-skill\\examples\\01_baroque_fugue_d_minor\\01_baroque_fugue_d_minor_analysis.png",
+      "qa_json": "C:\\Users\\codr9\\dev\\music-skill\\examples\\01_baroque_fugue_d_minor\\01_baroque_fugue_d_minor_qa_report.json"
     }
   },
   {
-    "title": "After Hours Ensemble (Multi-Agent Band Session)",
-    "key": "A natural_minor",
+    "title": "String Quartet in C Minor",
+    "key": "C harmonic_minor",
     "bpm": 112.0,
-    "duration_sec": 27.92,
-    "total_notes": 447,
-    "pitched_notes": 269,
-    "drum_hits": 178,
+    "duration_sec": 122.2,
+    "total_notes": 1471,
+    "pitched_notes": 1471,
+    "drum_hits": 0,
     "tracks": [
-      "bass",
-      "drums",
-      "guitar",
-      "rhodes",
-      "vocals"
+      "cello",
+      "viola",
+      "violin1",
+      "violin2"
     ],
     "peak_dbfs": -0.8,
-    "rms_dbfs": -12.32,
-    "crest_factor_db": 11.52,
-    "stereo_correlation": 0.803,
-    "scale_adherence_ratio": 0.985,
+    "rms_dbfs": -12.42,
+    "crest_factor_db": 11.62,
+    "stereo_correlation": 0.088,
+    "scale_adherence_ratio": 0.946,
     "is_clipping": false,
     "has_nan_or_inf": false,
     "status": "PASS",
     "rehearsal_summary": {
       "num_takes": 2,
-      "initial_synergy_score": 94.2,
-      "final_synergy_score": 98.2,
-      "synergy_improvement": 4.0,
+      "initial_synergy_score": 93.5,
+      "final_synergy_score": 94.8,
+      "synergy_improvement": 1.3,
       "band_roster": [
         {
           "agent": "HarmonyKeysAgent",
-          "role": "Keyboardist (rhodes: epiano)",
-          "track": "rhodes",
-          "instrument": "epiano"
-        },
-        {
-          "agent": "DrummerAgent",
-          "role": "Drummer (drums)",
-          "track": "drums",
-          "instrument": "drums"
+          "role": "Keyboardist (viola: strings)",
+          "track": "viola",
+          "instrument": "strings"
         },
         {
           "agent": "BassistAgent",
-          "role": "Bassist (bass: upright_bass)",
-          "track": "bass",
+          "role": "Bassist (cello: upright_bass)",
+          "track": "cello",
           "instrument": "upright_bass"
         },
         {
           "agent": "VocalistAgent",
-          "role": "Lead Vocalist (vocals: vocal_lead)",
-          "track": "vocals",
-          "instrument": "vocal_lead"
+          "role": "Vocal/Melody Lead (violin1: strings)",
+          "track": "violin1",
+          "instrument": "strings"
         },
         {
           "agent": "LeadSoloistAgent",
-          "role": "Lead Soloist (guitar: pluck_guitar)",
-          "track": "guitar",
-          "instrument": "pluck_guitar"
+          "role": "Lead Soloist (viola: strings)",
+          "track": "viola",
+          "instrument": "strings"
+        },
+        {
+          "agent": "ArpTextureAgent",
+          "role": "Arp/Texture (violin2: strings)",
+          "track": "violin2",
+          "instrument": "strings"
         }
       ]
     },
     "files": {
-      "wav": "C:\\Users\\codr9\\dev\\music-skill\\examples\\06_after_hours_agent_band\\06_after_hours_agent_band.wav",
-      "mp3": "C:\\Users\\codr9\\dev\\music-skill\\examples\\06_after_hours_agent_band\\06_after_hours_agent_band.mp3",
-      "midi": "C:\\Users\\codr9\\dev\\music-skill\\examples\\06_after_hours_agent_band\\06_after_hours_agent_band.mid",
-      "abc": "C:\\Users\\codr9\\dev\\music-skill\\examples\\06_after_hours_agent_band\\06_after_hours_agent_band.abc",
-      "musicxml": "C:\\Users\\codr9\\dev\\music-skill\\examples\\06_after_hours_agent_band\\06_after_hours_agent_band.musicxml",
-      "score_json": "C:\\Users\\codr9\\dev\\music-skill\\examples\\06_after_hours_agent_band\\06_after_hours_agent_band_score.json",
-      "rehearsal_json": "C:\\Users\\codr9\\dev\\music-skill\\examples\\06_after_hours_agent_band\\06_after_hours_agent_band_rehearsal.json",
-      "analysis_png": "C:\\Users\\codr9\\dev\\music-skill\\examples\\06_after_hours_agent_band\\06_after_hours_agent_band_analysis.png",
-      "qa_json": "C:\\Users\\codr9\\dev\\music-skill\\examples\\06_after_hours_agent_band\\06_after_hours_agent_band_qa_report.json"
+      "wav": "C:\\Users\\codr9\\dev\\music-skill\\examples\\02_classical_quartet_c_minor\\02_classical_quartet_c_minor.wav",
+      "mp3": "C:\\Users\\codr9\\dev\\music-skill\\examples\\02_classical_quartet_c_minor\\02_classical_quartet_c_minor.mp3",
+      "midi": "C:\\Users\\codr9\\dev\\music-skill\\examples\\02_classical_quartet_c_minor\\02_classical_quartet_c_minor.mid",
+      "abc": "C:\\Users\\codr9\\dev\\music-skill\\examples\\02_classical_quartet_c_minor\\02_classical_quartet_c_minor.abc",
+      "musicxml": "C:\\Users\\codr9\\dev\\music-skill\\examples\\02_classical_quartet_c_minor\\02_classical_quartet_c_minor.musicxml",
+      "score_json": "C:\\Users\\codr9\\dev\\music-skill\\examples\\02_classical_quartet_c_minor\\02_classical_quartet_c_minor_score.json",
+      "rehearsal_json": "C:\\Users\\codr9\\dev\\music-skill\\examples\\02_classical_quartet_c_minor\\02_classical_quartet_c_minor_rehearsal.json",
+      "analysis_png": "C:\\Users\\codr9\\dev\\music-skill\\examples\\02_classical_quartet_c_minor\\02_classical_quartet_c_minor_analysis.png",
+      "qa_json": "C:\\Users\\codr9\\dev\\music-skill\\examples\\02_classical_quartet_c_minor\\02_classical_quartet_c_minor_qa_report.json"
+    }
+  },
+  {
+    "title": "Elegy in E Minor",
+    "key": "E natural_minor",
+    "bpm": 108.0,
+    "duration_sec": 122.21,
+    "total_notes": 1355,
+    "pitched_notes": 1355,
+    "drum_hits": 0,
+    "tracks": [
+      "celesta",
+      "cello_bass",
+      "lead_strings",
+      "piano",
+      "strings"
+    ],
+    "peak_dbfs": -0.8,
+    "rms_dbfs": -12.65,
+    "crest_factor_db": 11.85,
+    "stereo_correlation": 0.172,
+    "scale_adherence_ratio": 0.956,
+    "is_clipping": false,
+    "has_nan_or_inf": false,
+    "status": "PASS",
+    "rehearsal_summary": {
+      "num_takes": 2,
+      "initial_synergy_score": 93.5,
+      "final_synergy_score": 94.2,
+      "synergy_improvement": 0.7,
+      "band_roster": [
+        {
+          "agent": "HarmonyKeysAgent",
+          "role": "Keyboardist (strings: strings)",
+          "track": "strings",
+          "instrument": "strings"
+        },
+        {
+          "agent": "BassistAgent",
+          "role": "Bassist (cello_bass: upright_bass)",
+          "track": "cello_bass",
+          "instrument": "upright_bass"
+        },
+        {
+          "agent": "VocalistAgent",
+          "role": "Vocal/Melody Lead (lead_strings: strings)",
+          "track": "lead_strings",
+          "instrument": "strings"
+        },
+        {
+          "agent": "LeadSoloistAgent",
+          "role": "Lead Soloist (celesta: bell)",
+          "track": "celesta",
+          "instrument": "bell"
+        },
+        {
+          "agent": "ArpTextureAgent",
+          "role": "Arp/Texture (piano: piano)",
+          "track": "piano",
+          "instrument": "piano"
+        }
+      ]
+    },
+    "files": {
+      "wav": "C:\\Users\\codr9\\dev\\music-skill\\examples\\03_romantic_tchaikovsky_e_minor\\03_romantic_tchaikovsky_e_minor.wav",
+      "mp3": "C:\\Users\\codr9\\dev\\music-skill\\examples\\03_romantic_tchaikovsky_e_minor\\03_romantic_tchaikovsky_e_minor.mp3",
+      "midi": "C:\\Users\\codr9\\dev\\music-skill\\examples\\03_romantic_tchaikovsky_e_minor\\03_romantic_tchaikovsky_e_minor.mid",
+      "abc": "C:\\Users\\codr9\\dev\\music-skill\\examples\\03_romantic_tchaikovsky_e_minor\\03_romantic_tchaikovsky_e_minor.abc",
+      "musicxml": "C:\\Users\\codr9\\dev\\music-skill\\examples\\03_romantic_tchaikovsky_e_minor\\03_romantic_tchaikovsky_e_minor.musicxml",
+      "score_json": "C:\\Users\\codr9\\dev\\music-skill\\examples\\03_romantic_tchaikovsky_e_minor\\03_romantic_tchaikovsky_e_minor_score.json",
+      "rehearsal_json": "C:\\Users\\codr9\\dev\\music-skill\\examples\\03_romantic_tchaikovsky_e_minor\\03_romantic_tchaikovsky_e_minor_rehearsal.json",
+      "analysis_png": "C:\\Users\\codr9\\dev\\music-skill\\examples\\03_romantic_tchaikovsky_e_minor\\03_romantic_tchaikovsky_e_minor_analysis.png",
+      "qa_json": "C:\\Users\\codr9\\dev\\music-skill\\examples\\03_romantic_tchaikovsky_e_minor\\03_romantic_tchaikovsky_e_minor_qa_report.json"
     }
   }
 ]
